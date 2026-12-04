@@ -2251,6 +2251,25 @@ for (const [lang, description] of Object.entries(SKY_HOOK_DESCRIPTIONS)) {
   I18N[lang].sky_hook_desc = description;
 }
 
+const OFFLINE_GAMES_DESCRIPTIONS = {
+  en: "Play chess, Sudoku, solitaire, Water Sort, and more in an offline game collection for Android.",
+  az: "Android üçün oflayn oyun kolleksiyasında şahmat, Sudoku, Solitaire, su çeşidləmə və digər oyunları oynayın.",
+  ru: "Играйте в шахматы, судоку, пасьянс, сортировку воды и другие игры без интернета на Android.",
+  tr: "Android için çevrimdışı oyun koleksiyonunda satranç, Sudoku, solitaire, su sıralama ve daha fazlasını oynayın.",
+  de: "Spiele Schach, Sudoku, Solitär, Wassersortier-Rätsel und mehr in einer Offline-Spielsammlung für Android.",
+  fr: "Jouez aux échecs, au sudoku, au solitaire, au tri de l’eau et à d’autres jeux hors ligne sur Android.",
+  es: "Juega al ajedrez, al sudoku, al solitario, a ordenar agua y a mucho más en una colección de juegos sin conexión para Android.",
+  pt: "Joga xadrez, sudoku, solitário, ordenação de água e muito mais numa coleção de jogos offline para Android.",
+  it: "Gioca a scacchi, sudoku, solitario, ordinamento dell’acqua e molto altro in una raccolta di giochi offline per Android.",
+  ar: "العب الشطرنج والسودوكو والسوليتير وفرز المياه وغيرها في مجموعة ألعاب لأجهزة Android تعمل دون اتصال بالإنترنت.",
+  zh: "在 Android 离线游戏合集里畅玩国际象棋、数独、纸牌接龙、水排序等游戏。",
+  ja: "チェス、数独、ソリティア、水の色分けパズルなどをオフラインで遊べるAndroid向けゲーム集。"
+};
+
+for (const [lang, description] of Object.entries(OFFLINE_GAMES_DESCRIPTIONS)) {
+  I18N[lang].offline_games_desc = description;
+}
+
 /* ── Core functions ────────────────────────────────────── */
 
 /**
