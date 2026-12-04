@@ -5,6 +5,7 @@ body.app-detail--squad { --accent: #eac77d; --glow: #55305d; --panel: #2c2434; -
 body.app-detail--dark { --accent: #ff6c82; --glow: #4a142a; --panel: #251a28; --border: #5a3546; }
 body.app-detail--wildwood { --accent: #f4cf81; --glow: #344b32; --panel: #252e27; --border: #596b50; }
 body.app-detail--sky-hook { --accent: #a5d9ff; --glow: #263f71; --panel: #252d45; --border: #4d6083; }
+body.app-detail--offline-games { --accent: #d7c7ff; --glow: #422b71; --panel: #2b2440; --border: #5f4d80; }
 .app-detail .navbar { background: rgba(19, 16, 23, .9); border-color: var(--border); }
 .app-detail .navbar__nav a, .app-detail .navbar__actions { color: #e3dbe5; }
 .app-detail .navbar__nav a:hover { color: var(--accent); }
