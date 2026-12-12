@@ -9,8 +9,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Status",
     "status": "Live on Google Play",
     "updated": "Last updated",
-    "date": "November 2, 2026",
-    "summary": "<strong>In short:</strong> Word Wheel saves your progress and preferences on your device and does not sell personal data. Core play works offline. The game contains only optional rewarded video ads, served by Google AdMob. Watching ads is not required. Optional Google Play Games sign-in and the XP leaderboard use Google's service only when you choose those features. There are no analytics or real-money purchases.",
+    "date": "December 12, 2026",
+    "summary": "<strong>In short:</strong> Word Wheel saves your progress and preferences on your device and does not sell personal data. Core play works offline. The game contains only optional rewarded video ads, served by Google AdMob. Watching ads is not required. Optional Google Play Games sign-in and the XP leaderboard use Google's service only when you choose those features. Google Play processes optional in-app purchases where they are available.",
     "future": "<strong>Before anything changes:</strong> If a future release adds analytics, online services, word reporting, or another third-party service, this policy and the store disclosures will be updated before that feature is released.",
     "sections": [
       [
@@ -31,15 +31,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Offline use, connectivity, and permissions",
-        "<p>Core play works offline. Internet access is used only to:</p><ul><li>load video ads;</li><li>display the consent form;</li><li>provide optional Google Play Games sign-in and the XP leaderboard.</li></ul><p>When there is no internet connection, ad buttons are hidden and the rest of the game works normally. The game does not request access to location, camera, microphone, contacts, photos, external storage, or other sensitive device data. The advertising SDK uses the AD_ID permission to read the Android advertising ID.</p>"
+        "<p>Core play works offline. Internet access is used to:</p><ul><li>load video ads;</li><li>display the consent form;</li><li>provide optional Google Play Games sign-in and the XP leaderboard;</li><li>process in-app purchases where available.</li></ul><p>When there is no internet connection, ad buttons are hidden and the rest of the game works normally. The game does not request access to location, camera, microphone, contacts, photos, external storage, or other sensitive device data. The advertising SDK uses the AD_ID permission to read the Android advertising ID.</p>"
       ],
       [
         "6. Age and children",
-        "<p>Word Wheel is for players <strong>aged 13 and up</strong> and is not directed at children under 13. The game has no registration, chat, public profile, user-generated content, gambling, or real-money purchases. Stores may assign regional age ratings separately.</p>"
+        "<p>Word Wheel is for players <strong>aged 13 and up</strong> and is not directed at children under 13. The game has no registration, chat, public profile, user-generated content, or gambling. Stores may assign regional age ratings separately.</p>"
       ],
       [
         "7. Third parties",
-        "<p>The game uses two third-party services: Google AdMob for advertising and optional Google Play Games. Both are governed by Google's policies. The game has no analytics, crash-reporting, cloud-save, social-network, or purchase SDKs. Google Play may process store and device data separately from the game.</p>"
+        "<p>The game uses Google AdMob for advertising and offers optional Google Play Games features. The game has no analytics, crash-reporting, cloud-save, or social-network SDKs. Google Play may process store and device data separately from the game.</p><p>Where paid in-app purchases are available, Google Play processes the payment and manages your payment details. The game can use the product and purchase confirmation to grant what you buy. BieMTech does not receive your card or other payment method details. Google keeps its transaction records under its own privacy policy. <a href=\"https://policies.google.com/privacy\">Google Privacy Policy</a></p>"
       ],
       [
         "8. Retention, security, and deletion",
@@ -61,8 +61,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Status",
     "status": "Google Play-də yayımdadır",
     "updated": "Son yenilənmə",
-    "date": "2 noyabr 2026",
-    "summary": "<strong>Qısa məzmun:</strong> Word Wheel irəliləyişinizi və seçimlərinizi cihazınızda saxlayır və şəxsi məlumatları satmır. Əsas oyun oflayn işləyir. Oyunda yalnız sizin seçiminizlə izlənilən mükafatlı video reklamlar var, onları Google AdMob göstərir. Reklama baxmaq məcburi deyil. İstəyə bağlı Google Play Games girişi və XP lider cədvəli Google xidmətindən yalnız siz bu funksiyaları seçəndə istifadə edir. Oyunda analitika və real pulla alış yoxdur.",
+    "date": "12 dekabr 2026",
+    "summary": "<strong>Qısa məzmun:</strong> Word Wheel irəliləyişinizi və seçimlərinizi cihazınızda saxlayır və şəxsi məlumatları satmır. Əsas oyun oflayn işləyir. Oyunda yalnız sizin seçiminizlə izlənilən mükafatlı video reklamlar var, onları Google AdMob göstərir. Reklama baxmaq məcburi deyil. İstəyə bağlı Google Play Games girişi və XP lider cədvəli Google xidmətindən yalnız siz bu funksiyaları seçəndə istifadə edir. Əlçatan olan versiyalarda istəyə bağlı oyundaxili alışları Google Play emal edir.",
     "future": "<strong>Dəyişiklikdən əvvəl:</strong> Gələcək versiyaya analitika, onlayn xidmət, söz hesabatı və ya başqa üçüncü tərəf xidməti əlavə olunarsa, bu siyasət və mağaza bəyannamələri həmin funksiya yayımlanmadan əvvəl yenilənəcək.",
     "sections": [
       [
@@ -83,15 +83,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Oflayn istifadə, bağlantı və icazələr",
-        "<p>Əsas oyun oflayn işləyir. İnternet yalnız bu məqsədlərlə istifadə olunur:</p><ul><li>reklam videolarını yükləmək;</li><li>razılıq formasını göstərmək;</li><li>istəyə bağlı Google Play Games girişi və XP lider cədvəli.</li></ul><p>İnternet olmayanda reklam düymələri görünmür, oyunun qalan hissəsi isə adi qaydada işləyir. Oyun məkan, kamera, mikrofon, kontakt, şəkil, xarici yaddaş və digər həssas cihaz məlumatlarına giriş istəmir. Reklam SDK-sı Android reklam ID-sini oxumaq üçün AD_ID icazəsindən istifadə edir.</p>"
+        "<p>Əsas oyun oflayn işləyir. İnternet bu məqsədlərlə istifadə olunur:</p><ul><li>reklam videolarını yükləmək;</li><li>razılıq formasını göstərmək;</li><li>istəyə bağlı Google Play Games girişi və XP lider cədvəli;</li><li>əlçatan olduqda oyundaxili alışların emalı.</li></ul><p>İnternet olmayanda reklam düymələri görünmür, oyunun qalan hissəsi isə adi qaydada işləyir. Oyun məkan, kamera, mikrofon, kontakt, şəkil, xarici yaddaş və digər həssas cihaz məlumatlarına giriş istəmir. Reklam SDK-sı Android reklam ID-sini oxumaq üçün AD_ID icazəsindən istifadə edir.</p>"
       ],
       [
         "6. Yaş və uşaqlar",
-        "<p>Word Wheel <strong>13 yaş və yuxarı</strong> oyunçular üçündür və 13 yaşdan kiçik uşaqlara yönəlməyib. Oyunda qeydiyyat, söhbət, açıq profil, istifadəçi kontenti, qumar və real pulla alış yoxdur. Mağazalar regional yaş reytinqlərini ayrıca təyin edə bilər.</p>"
+        "<p>Word Wheel <strong>13 yaş və yuxarı</strong> oyunçular üçündür və 13 yaşdan kiçik uşaqlara yönəlməyib. Oyunda qeydiyyat, söhbət, açıq profil, istifadəçi kontenti və ya qumar yoxdur. Mağazalar regional yaş reytinqlərini ayrıca təyin edə bilər.</p>"
       ],
       [
         "7. Üçüncü tərəflər",
-        "<p>Oyun iki üçüncü tərəf xidmətindən istifadə edir: reklam üçün Google AdMob və istəyə bağlı Google Play Games. Hər ikisi Google-un siyasətləri ilə tənzimlənir. Oyunda analitika, xəta hesabatı, bulud yaddaşı, sosial şəbəkə və ya alış SDK-sı yoxdur. Google Play mağaza və cihaz məlumatlarını oyundan ayrıca emal edə bilər.</p>"
+        "<p>Oyun reklamlar üçün Google AdMob-dan istifadə edir və istəyə bağlı Google Play Games funksiyaları təklif edir. Oyunda analitika, xəta hesabatı, bulud yaddaşı və ya sosial şəbəkə SDK-sı yoxdur. Google Play mağaza və cihaz məlumatlarını oyundan ayrıca emal edə bilər.</p><p>Pullu oyundaxili alışlar əlçatan olduqda Google Play ödənişi emal edir və ödəniş məlumatlarınızı idarə edir. Oyun aldığınızı təqdim etmək üçün məhsul və alış təsdiqi məlumatlarından istifadə edə bilər. BieMTech kartınızın və ya digər ödəniş üsulunuzun məlumatlarını almır. Google əməliyyat qeydlərini öz məxfilik siyasətinə uyğun saxlayır. <a href=\"https://policies.google.com/privacy\">Google Məxfilik Siyasəti</a></p>"
       ],
       [
         "8. Saxlama, təhlükəsizlik və silmə",
@@ -113,8 +113,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Статус",
     "status": "Доступно в Google Play",
     "updated": "Последнее обновление",
-    "date": "2 ноября 2026 г.",
-    "summary": "<strong>Кратко:</strong> Word Wheel сохраняет прогресс и настройки на вашем устройстве и не продаёт персональные данные. Основная игра работает офлайн. В игре есть только добровольно просматриваемые видеоролики с вознаграждением от Google AdMob. Смотреть рекламу необязательно. Вход в Google Play Games и рейтинг XP используют сервис Google только при выборе этих функций. Аналитики и покупок за реальные деньги нет.",
+    "date": "12 декабря 2026 г.",
+    "summary": "<strong>Кратко:</strong> Word Wheel сохраняет прогресс и настройки на вашем устройстве и не продаёт персональные данные. Основная игра работает офлайн. В игре есть только добровольно просматриваемые видеоролики с вознаграждением от Google AdMob. Смотреть рекламу необязательно. Вход в Google Play Games и рейтинг XP используют сервис Google только при выборе этих функций. Необязательные покупки в игре, если они доступны, обрабатывает Google Play.",
     "future": "<strong>До изменений:</strong> Если в будущей версии появятся аналитика, онлайн-сервисы, отправка сообщений о словах или другой сторонний сервис, эта политика и декларации магазина будут обновлены до выпуска функции.",
     "sections": [
       [
@@ -135,15 +135,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Офлайн-работа, подключение и разрешения",
-        "<p>Основная игра работает офлайн. Интернет используется только для:</p><ul><li>загрузки рекламных видео;</li><li>показа формы согласия;</li><li>необязательного входа в Google Play Games и рейтинга XP.</li></ul><p>Без интернета рекламные кнопки скрыты, а остальная игра работает как обычно. Игра не запрашивает доступ к местоположению, камере, микрофону, контактам, фотографиям, внешнему хранилищу или другим конфиденциальным данным устройства. Рекламный SDK использует разрешение AD_ID для чтения рекламного идентификатора Android.</p>"
+        "<p>Основная игра работает офлайн. Интернет используется для:</p><ul><li>загрузки рекламных видео;</li><li>показа формы согласия;</li><li>необязательного входа в Google Play Games и рейтинга XP;</li><li>обработки покупок в игре, если они доступны.</li></ul><p>Без интернета рекламные кнопки скрыты, а остальная игра работает как обычно. Игра не запрашивает доступ к местоположению, камере, микрофону, контактам, фотографиям, внешнему хранилищу или другим конфиденциальным данным устройства. Рекламный SDK использует разрешение AD_ID для чтения рекламного идентификатора Android.</p>"
       ],
       [
         "6. Возраст и дети",
-        "<p>Word Wheel предназначена для игроков <strong>от 13 лет</strong> и не ориентирована на детей младше 13 лет. В игре нет регистрации, чата, публичного профиля, пользовательского контента, азартных игр или покупок за реальные деньги. Магазины могут отдельно присваивать региональные возрастные рейтинги.</p>"
+        "<p>Word Wheel предназначена для игроков <strong>от 13 лет</strong> и не ориентирована на детей младше 13 лет. В игре нет регистрации, чата, публичного профиля, пользовательского контента или азартных игр. Магазины могут отдельно присваивать региональные возрастные рейтинги.</p>"
       ],
       [
         "7. Сторонние сервисы",
-        "<p>Игра использует два сторонних сервиса: Google AdMob для рекламы и необязательный Google Play Games. Оба регулируются политиками Google. В игре нет SDK аналитики, отчётов о сбоях, облачного сохранения, социальных сетей или покупок. Google Play может обрабатывать данные магазина и устройства отдельно от игры.</p>"
+        "<p>Для рекламы игра использует Google AdMob. Функции Google Play Games доступны по желанию. В игре нет SDK аналитики, отчётов о сбоях, облачного сохранения или социальных сетей. Google Play может обрабатывать данные магазина и устройства отдельно от игры.</p><p>Если в игре доступны платные покупки, платежи и платёжные данные обрабатывает Google Play. Игра может использовать сведения о товаре и подтверждение покупки, чтобы предоставить купленное. BieMTech не получает данные вашей карты или другого способа оплаты. Google хранит сведения о транзакциях по своей политике конфиденциальности. <a href=\"https://policies.google.com/privacy\">Политика конфиденциальности Google</a></p>"
       ],
       [
         "8. Хранение, безопасность и удаление",
@@ -165,8 +165,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Durum",
     "status": "Google Play'de yayında",
     "updated": "Son güncelleme",
-    "date": "2 Kasım 2026",
-    "summary": "<strong>Kısaca:</strong> Word Wheel ilerlemenizi ve tercihlerinizi cihazınızda saklar ve kişisel verileri satmaz. Ana oyun çevrimdışı çalışır. Oyunda yalnızca sizin seçiminizle izlenen, Google AdMob tarafından sunulan ödüllü video reklamlar vardır. Reklam izlemek zorunlu değildir. İsteğe bağlı Google Play Games girişi ve XP liderlik tablosu yalnızca bu özellikleri seçtiğinizde Google hizmetini kullanır. Oyunda analiz veya gerçek parayla satın alma yoktur.",
+    "date": "12 Aralık 2026",
+    "summary": "<strong>Kısaca:</strong> Word Wheel ilerlemenizi ve tercihlerinizi cihazınızda saklar ve kişisel verileri satmaz. Ana oyun çevrimdışı çalışır. Oyunda yalnızca sizin seçiminizle izlenen, Google AdMob tarafından sunulan ödüllü video reklamlar vardır. Reklam izlemek zorunlu değildir. İsteğe bağlı Google Play Games girişi ve XP liderlik tablosu yalnızca bu özellikleri seçtiğinizde Google hizmetini kullanır. Sunulduğu sürümlerde isteğe bağlı uygulama içi satın almaları Google Play işler.",
     "future": "<strong>Değişiklikten önce:</strong> Gelecek sürüme analiz, çevrimiçi hizmet, kelime bildirme veya başka bir üçüncü taraf hizmeti eklenirse bu politika ve mağaza beyanları ilgili özellik yayımlanmadan önce güncellenecektir.",
     "sections": [
       [
@@ -187,15 +187,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Çevrimdışı kullanım, bağlantı ve izinler",
-        "<p>Ana oyun çevrimdışı çalışır. İnternet yalnızca şu amaçlarla kullanılır:</p><ul><li>video reklamları yüklemek;</li><li>rıza formunu göstermek;</li><li>isteğe bağlı Google Play Games girişi ve XP liderlik tablosu.</li></ul><p>İnternet yokken reklam düğmeleri gizlenir ve oyunun geri kalanı normal çalışır. Oyun konum, kamera, mikrofon, kişiler, fotoğraflar, harici depolama veya diğer hassas cihaz verilerine erişim istemez. Reklam SDK'sı Android reklam kimliğini okumak için AD_ID iznini kullanır.</p>"
+        "<p>Ana oyun çevrimdışı çalışır. İnternet şu amaçlarla kullanılır:</p><ul><li>video reklamları yüklemek;</li><li>rıza formunu göstermek;</li><li>isteğe bağlı Google Play Games girişi ve XP liderlik tablosu;</li><li>sunulduğunda uygulama içi satın almaları işlemek.</li></ul><p>İnternet yokken reklam düğmeleri gizlenir ve oyunun geri kalanı normal çalışır. Oyun konum, kamera, mikrofon, kişiler, fotoğraflar, harici depolama veya diğer hassas cihaz verilerine erişim istemez. Reklam SDK'sı Android reklam kimliğini okumak için AD_ID iznini kullanır.</p>"
       ],
       [
         "6. Yaş ve çocuklar",
-        "<p>Word Wheel <strong>13 yaş ve üzeri</strong> oyuncular içindir ve 13 yaşından küçük çocukları hedeflemez. Oyunda kayıt, sohbet, herkese açık profil, kullanıcı içeriği, kumar veya gerçek parayla satın alma yoktur. Mağazalar bölgesel yaş derecelendirmelerini ayrıca belirleyebilir.</p>"
+        "<p>Word Wheel <strong>13 yaş ve üzeri</strong> oyuncular içindir ve 13 yaşından küçük çocukları hedeflemez. Oyunda kayıt, sohbet, herkese açık profil, kullanıcı içeriği veya kumar yoktur. Mağazalar bölgesel yaş derecelendirmelerini ayrıca belirleyebilir.</p>"
       ],
       [
         "7. Üçüncü taraflar",
-        "<p>Oyun iki üçüncü taraf hizmeti kullanır: reklamlar için Google AdMob ve isteğe bağlı Google Play Games. Her ikisi de Google'ın politikalarına tabidir. Oyunda analiz, çökme raporlama, bulut kayıt, sosyal ağ veya satın alma SDK'sı yoktur. Google Play, mağaza ve cihaz verilerini oyundan ayrı işleyebilir.</p>"
+        "<p>Oyun reklamlar için Google AdMob kullanır ve isteğe bağlı Google Play Games özellikleri sunar. Oyunda analiz, çökme raporlama, bulut kayıt veya sosyal ağ SDK’sı yoktur. Google Play, mağaza ve cihaz verilerini oyundan ayrı işleyebilir.</p><p>Ücretli uygulama içi satın almalar sunulduğunda Google Play ödemeyi ve ödeme bilgilerinizi işler. Oyun satın aldığınız ürünü sağlamak için ürün bilgilerini ve satın alma onayını kullanabilir. BieMTech kartınızın veya diğer ödeme yönteminizin bilgilerini almaz. Google işlem kayıtlarını kendi gizlilik politikasına göre saklar. <a href=\"https://policies.google.com/privacy\">Google Gizlilik Politikası</a></p>"
       ],
       [
         "8. Saklama, güvenlik ve silme",
@@ -217,8 +217,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Status",
     "status": "Bei Google Play verfügbar",
     "updated": "Zuletzt aktualisiert",
-    "date": "2. November 2026",
-    "summary": "<strong>Kurz gesagt:</strong> Word Wheel speichert Fortschritt und Einstellungen auf Ihrem Gerät und verkauft keine personenbezogenen Daten. Das Hauptspiel funktioniert offline. Es gibt ausschließlich freiwillige Videoanzeigen mit Belohnung, die Google AdMob bereitstellt. Werbung anzusehen ist keine Pflicht. Die optionale Anmeldung bei Google Play Games und die XP-Bestenliste nutzen Googles Dienst nur, wenn Sie diese Funktionen wählen. Es gibt weder Analysen noch Käufe mit echtem Geld.",
+    "date": "12. Dezember 2026",
+    "summary": "<strong>Kurz gesagt:</strong> Word Wheel speichert Fortschritt und Einstellungen auf Ihrem Gerät und verkauft keine personenbezogenen Daten. Das Hauptspiel funktioniert offline. Es gibt ausschließlich freiwillige Videoanzeigen mit Belohnung, die Google AdMob bereitstellt. Werbung anzusehen ist keine Pflicht. Die optionale Anmeldung bei Google Play Games und die XP-Bestenliste nutzen Googles Dienst nur, wenn Sie diese Funktionen wählen. Optionale In-App-Käufe werden, sofern verfügbar, über Google Play abgewickelt.",
     "future": "<strong>Vor Änderungen:</strong> Falls eine künftige Version Analysen, Onlinedienste, Wortmeldungen oder einen weiteren Drittanbieterdienst hinzufügt, werden diese Richtlinie und die Angaben im Store vor Veröffentlichung der Funktion aktualisiert.",
     "sections": [
       [
@@ -239,15 +239,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Offlinenutzung, Verbindung und Berechtigungen",
-        "<p>Das Hauptspiel funktioniert offline. Internetzugang wird nur verwendet, um:</p><ul><li>Werbevideos zu laden;</li><li>das Einwilligungsformular anzuzeigen;</li><li>die optionale Anmeldung bei Google Play Games und die XP-Bestenliste bereitzustellen.</li></ul><p>Ohne Internet werden die Werbeschaltflächen ausgeblendet; der Rest des Spiels funktioniert wie gewohnt. Das Spiel fordert keinen Zugriff auf Standort, Kamera, Mikrofon, Kontakte, Fotos, externen Speicher oder andere sensible Gerätedaten an. Das Werbe-SDK verwendet die Berechtigung AD_ID, um die Android-Werbe-ID zu lesen.</p>"
+        "<p>Das Hauptspiel funktioniert offline. Internetzugang wird verwendet, um:</p><ul><li>Werbevideos zu laden;</li><li>das Einwilligungsformular anzuzeigen;</li><li>die optionale Anmeldung bei Google Play Games und die XP-Bestenliste bereitzustellen;</li><li>verfügbare In-App-Käufe abzuwickeln.</li></ul><p>Ohne Internet werden die Werbeschaltflächen ausgeblendet; der Rest des Spiels funktioniert wie gewohnt. Das Spiel fordert keinen Zugriff auf Standort, Kamera, Mikrofon, Kontakte, Fotos, externen Speicher oder andere sensible Gerätedaten an. Das Werbe-SDK verwendet die Berechtigung AD_ID, um die Android-Werbe-ID zu lesen.</p>"
       ],
       [
         "6. Alter und Kinder",
-        "<p>Word Wheel ist für Spielende <strong>ab 13 Jahren</strong> bestimmt und richtet sich nicht an Kinder unter 13 Jahren. Es gibt keine Registrierung, Chats, öffentlichen Profile, nutzergenerierten Inhalte, Glücksspiele oder Käufe mit echtem Geld. Stores können regionale Altersfreigaben gesondert vergeben.</p>"
+        "<p>Word Wheel ist für Spielende <strong>ab 13 Jahren</strong> bestimmt und richtet sich nicht an Kinder unter 13 Jahren. Es gibt keine Registrierung, Chats, öffentlichen Profile, nutzergenerierten Inhalte oder Glücksspiele. Stores können regionale Altersfreigaben gesondert vergeben.</p>"
       ],
       [
         "7. Drittanbieter",
-        "<p>Das Spiel verwendet zwei Drittanbieterdienste: Google AdMob für Werbung und optional Google Play Games. Für beide gelten Googles Richtlinien. Es gibt keine SDKs für Analysen, Absturzberichte, Cloud-Speicherung, soziale Netzwerke oder Käufe. Google Play kann Store- und Gerätedaten unabhängig vom Spiel verarbeiten.</p>"
+        "<p>Das Spiel verwendet Google AdMob für Werbung und bietet optionale Funktionen von Google Play Games. Es gibt keine SDKs für Analysen, Absturzberichte, Cloud-Speicherung oder soziale Netzwerke. Google Play kann Store- und Gerätedaten unabhängig vom Spiel verarbeiten.</p><p>Wenn kostenpflichtige In-App-Käufe verfügbar sind, wickelt Google Play die Zahlung ab und verarbeitet deine Zahlungsdaten. Das Spiel kann Produktdaten und die Kaufbestätigung verwenden, um dir das Gekaufte bereitzustellen. BieMTech erhält keine Karten- oder sonstigen Zahlungsmitteldaten. Google speichert seine Transaktionsdaten gemäß seiner Datenschutzerklärung. <a href=\"https://policies.google.com/privacy\">Datenschutzerklärung von Google</a></p>"
       ],
       [
         "8. Aufbewahrung, Sicherheit und Löschung",
@@ -269,8 +269,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Statut",
     "status": "Disponible sur Google Play",
     "updated": "Dernière mise à jour",
-    "date": "2 novembre 2026",
-    "summary": "<strong>En bref :</strong> Word Wheel conserve votre progression et vos préférences sur votre appareil et ne vend pas de données personnelles. Le jeu principal fonctionne hors ligne. Il contient uniquement des vidéos publicitaires avec récompense, regardées à votre initiative et diffusées par Google AdMob. Leur visionnage est facultatif. La connexion à Google Play Games et le classement XP facultatifs utilisent le service de Google uniquement si vous les choisissez. Il n'y a ni analyse ni achat en argent réel.",
+    "date": "12 décembre 2026",
+    "summary": "<strong>En bref :</strong> Word Wheel conserve votre progression et vos préférences sur votre appareil et ne vend pas de données personnelles. Le jeu principal fonctionne hors ligne. Il contient uniquement des vidéos publicitaires avec récompense, regardées à votre initiative et diffusées par Google AdMob. Leur visionnage est facultatif. La connexion à Google Play Games et le classement XP facultatifs utilisent le service de Google uniquement si vous les choisissez. Les achats intégrés facultatifs, lorsqu’ils sont disponibles, sont traités par Google Play.",
     "future": "<strong>Avant tout changement :</strong> Si une future version ajoute des analyses, des services en ligne, le signalement de mots ou un autre service tiers, cette politique et les déclarations de la boutique seront mises à jour avant la sortie de la fonctionnalité.",
     "sections": [
       [
@@ -291,15 +291,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Utilisation hors ligne, connexion et autorisations",
-        "<p>Le jeu principal fonctionne hors ligne. Internet sert uniquement à :</p><ul><li>charger les vidéos publicitaires ;</li><li>afficher le formulaire de consentement ;</li><li>fournir la connexion à Google Play Games et le classement XP facultatifs.</li></ul><p>Sans Internet, les boutons publicitaires sont masqués et le reste du jeu fonctionne normalement. Le jeu ne demande pas l'accès à la position, à la caméra, au microphone, aux contacts, aux photos, au stockage externe ou à d'autres données sensibles de l'appareil. Le SDK publicitaire utilise l'autorisation AD_ID pour lire l'identifiant publicitaire Android.</p>"
+        "<p>Le jeu principal fonctionne hors ligne. Internet sert à :</p><ul><li>charger les vidéos publicitaires ;</li><li>afficher le formulaire de consentement ;</li><li>fournir la connexion à Google Play Games et le classement XP facultatifs;</li><li>traiter les achats intégrés lorsqu’ils sont disponibles.</li></ul><p>Sans Internet, les boutons publicitaires sont masqués et le reste du jeu fonctionne normalement. Le jeu ne demande pas l'accès à la position, à la caméra, au microphone, aux contacts, aux photos, au stockage externe ou à d'autres données sensibles de l'appareil. Le SDK publicitaire utilise l'autorisation AD_ID pour lire l'identifiant publicitaire Android.</p>"
       ],
       [
         "6. Âge et enfants",
-        "<p>Word Wheel est destiné aux joueurs <strong>de 13 ans et plus</strong> et ne cible pas les enfants de moins de 13 ans. Le jeu ne comporte ni inscription, chat, profil public, contenu utilisateur, jeu d'argent ni achat en argent réel. Les boutiques peuvent attribuer séparément des classifications d'âge régionales.</p>"
+        "<p>Word Wheel est destiné aux joueurs <strong>de 13 ans et plus</strong> et ne cible pas les enfants de moins de 13 ans. Le jeu ne comporte ni inscription, chat, profil public, contenu utilisateur ni jeu d'argent. Les boutiques peuvent attribuer séparément des classifications d'âge régionales.</p>"
       ],
       [
         "7. Tiers",
-        "<p>Le jeu utilise deux services tiers : Google AdMob pour les publicités et, de façon facultative, Google Play Games. Tous deux sont régis par les politiques de Google. Le jeu n'inclut aucun SDK d'analyse, de rapport de plantage, de sauvegarde cloud, de réseau social ou d'achat. Google Play peut traiter des données de boutique et d'appareil séparément du jeu.</p>"
+        "<p>Le jeu utilise Google AdMob pour la publicité et propose des fonctionnalités facultatives de Google Play Games. Le jeu n'inclut aucun SDK d'analyse, de rapport de plantage, de sauvegarde cloud ni de réseau social. Google Play peut traiter des données de boutique et d'appareil séparément du jeu.</p><p>Lorsque des achats intégrés payants sont disponibles, Google Play traite le paiement et gère vos données de paiement. Le jeu peut utiliser les informations sur le produit et la confirmation d’achat pour vous donner accès à votre achat. BieMTech ne reçoit aucune donnée de votre carte ou d’un autre moyen de paiement. Google conserve les données de transaction conformément à ses règles de confidentialité. <a href=\"https://policies.google.com/privacy\">Règles de confidentialité de Google</a></p>"
       ],
       [
         "8. Conservation, sécurité et suppression",
@@ -321,8 +321,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Estado",
     "status": "Disponible en Google Play",
     "updated": "Última actualización",
-    "date": "2 de noviembre de 2026",
-    "summary": "<strong>En resumen:</strong> Word Wheel guarda tu progreso y preferencias en tu dispositivo y no vende datos personales. El juego principal funciona sin conexión. Solo contiene vídeos publicitarios con recompensa que eliges ver, servidos por Google AdMob. Ver anuncios no es obligatorio. El inicio de sesión en Google Play Games y la clasificación de XP opcionales usan el servicio de Google solo si eliges esas funciones. No hay analíticas ni compras con dinero real.",
+    "date": "12 de diciembre de 2026",
+    "summary": "<strong>En resumen:</strong> Word Wheel guarda tu progreso y preferencias en tu dispositivo y no vende datos personales. El juego principal funciona sin conexión. Solo contiene vídeos publicitarios con recompensa que eliges ver, servidos por Google AdMob. Ver anuncios no es obligatorio. El inicio de sesión en Google Play Games y la clasificación de XP opcionales usan el servicio de Google solo si eliges esas funciones. Google Play procesa las compras opcionales dentro de la aplicación cuando están disponibles.",
     "future": "<strong>Antes de los cambios:</strong> Si una futura versión añade analíticas, servicios en línea, envío de informes sobre palabras u otro servicio de terceros, esta política y las declaraciones de la tienda se actualizarán antes de publicar la función.",
     "sections": [
       [
@@ -343,15 +343,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Uso sin conexión, conectividad y permisos",
-        "<p>El juego principal funciona sin conexión. Internet se usa solo para:</p><ul><li>cargar vídeos publicitarios;</li><li>mostrar el formulario de consentimiento;</li><li>ofrecer el inicio de sesión en Google Play Games y la clasificación de XP opcionales.</li></ul><p>Sin Internet, los botones de anuncios se ocultan y el resto del juego funciona normalmente. El juego no solicita acceso a la ubicación, cámara, micrófono, contactos, fotos, almacenamiento externo ni otros datos sensibles del dispositivo. El SDK publicitario usa el permiso AD_ID para leer el identificador publicitario de Android.</p>"
+        "<p>El juego principal funciona sin conexión. Internet se usa para:</p><ul><li>cargar vídeos publicitarios;</li><li>mostrar el formulario de consentimiento;</li><li>ofrecer el inicio de sesión en Google Play Games y la clasificación de XP opcionales;</li><li>procesar las compras dentro de la aplicación cuando estén disponibles.</li></ul><p>Sin Internet, los botones de anuncios se ocultan y el resto del juego funciona normalmente. El juego no solicita acceso a la ubicación, cámara, micrófono, contactos, fotos, almacenamiento externo ni otros datos sensibles del dispositivo. El SDK publicitario usa el permiso AD_ID para leer el identificador publicitario de Android.</p>"
       ],
       [
         "6. Edad y menores",
-        "<p>Word Wheel está destinado a jugadores <strong>de 13 años en adelante</strong> y no está dirigido a menores de 13 años. No incluye registro, chat, perfil público, contenido generado por usuarios, juegos de azar ni compras con dinero real. Las tiendas pueden asignar clasificaciones de edad regionales por separado.</p>"
+        "<p>Word Wheel está destinado a jugadores <strong>de 13 años en adelante</strong> y no está dirigido a menores de 13 años. No incluye registro, chat, perfil público, contenido generado por usuarios ni juegos de azar. Las tiendas pueden asignar clasificaciones de edad regionales por separado.</p>"
       ],
       [
         "7. Terceros",
-        "<p>El juego usa dos servicios de terceros: Google AdMob para publicidad y Google Play Games de forma opcional. Ambos se rigen por las políticas de Google. El juego no incluye SDK de analíticas, informes de fallos, guardado en la nube, redes sociales ni compras. Google Play puede tratar datos de la tienda y del dispositivo por separado del juego.</p>"
+        "<p>El juego utiliza Google AdMob para la publicidad y ofrece funciones opcionales de Google Play Games. El juego no incluye SDK de analíticas, informes de fallos, guardado en la nube ni redes sociales. Google Play puede tratar datos de la tienda y del dispositivo por separado del juego.</p><p>Cuando hay compras de pago dentro de la aplicación, Google Play tramita el pago y gestiona tus datos de pago. El juego puede usar la información del producto y la confirmación de compra para entregarte lo que compraste. BieMTech no recibe los datos de tu tarjeta ni de otros medios de pago. Google conserva sus registros de transacciones conforme a su política de privacidad. <a href=\"https://policies.google.com/privacy\">Política de privacidad de Google</a></p>"
       ],
       [
         "8. Conservación, seguridad y eliminación",
@@ -373,8 +373,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Status",
     "status": "Disponível no Google Play",
     "updated": "Última atualização",
-    "date": "2 de novembro de 2026",
-    "summary": "<strong>Em resumo:</strong> Word Wheel salva seu progresso e suas preferências no dispositivo e não vende dados pessoais. O jogo principal funciona offline. Há apenas vídeos de anúncios com recompensa que você escolhe assistir, exibidos pelo Google AdMob. Assistir a anúncios não é obrigatório. O login no Google Play Games e o placar de XP opcionais usam o serviço do Google somente quando você escolhe esses recursos. Não há análises nem compras com dinheiro real.",
+    "date": "12 de dezembro de 2026",
+    "summary": "<strong>Em resumo:</strong> Word Wheel salva seu progresso e suas preferências no dispositivo e não vende dados pessoais. O jogo principal funciona offline. Há apenas vídeos de anúncios com recompensa que você escolhe assistir, exibidos pelo Google AdMob. Assistir a anúncios não é obrigatório. O login no Google Play Games e o placar de XP opcionais usam o serviço do Google somente quando você escolhe esses recursos. O Google Play processa as compras opcionais no app quando disponíveis.",
     "future": "<strong>Antes de mudanças:</strong> Se uma versão futura adicionar análises, serviços online, envio de relatos sobre palavras ou outro serviço de terceiros, esta política e as declarações da loja serão atualizadas antes da publicação do recurso.",
     "sections": [
       [
@@ -395,15 +395,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Uso offline, conexão e permissões",
-        "<p>O jogo principal funciona offline. A internet é usada somente para:</p><ul><li>carregar vídeos de anúncios;</li><li>exibir o formulário de consentimento;</li><li>fornecer o login no Google Play Games e o placar de XP opcionais.</li></ul><p>Sem internet, os botões de anúncios ficam ocultos e o restante do jogo funciona normalmente. O jogo não solicita acesso à localização, câmera, microfone, contatos, fotos, armazenamento externo ou outros dados sensíveis do dispositivo. O SDK de publicidade usa a permissão AD_ID para ler o ID de publicidade do Android.</p>"
+        "<p>O jogo principal funciona offline. A internet é usada para:</p><ul><li>carregar vídeos de anúncios;</li><li>exibir o formulário de consentimento;</li><li>fornecer o login no Google Play Games e o placar de XP opcionais;</li><li>processar compras no app quando disponíveis.</li></ul><p>Sem internet, os botões de anúncios ficam ocultos e o restante do jogo funciona normalmente. O jogo não solicita acesso à localização, câmera, microfone, contatos, fotos, armazenamento externo ou outros dados sensíveis do dispositivo. O SDK de publicidade usa a permissão AD_ID para ler o ID de publicidade do Android.</p>"
       ],
       [
         "6. Idade e crianças",
-        "<p>Word Wheel é destinado a jogadores <strong>a partir de 13 anos</strong> e não é direcionado a menores de 13 anos. O jogo não tem cadastro, bate-papo, perfil público, conteúdo de usuários, jogos de azar ou compras com dinheiro real. As lojas podem atribuir classificações etárias regionais separadamente.</p>"
+        "<p>Word Wheel é destinado a jogadores <strong>a partir de 13 anos</strong> e não é direcionado a menores de 13 anos. O jogo não tem cadastro, bate-papo, perfil público, conteúdo de usuários ou jogos de azar. As lojas podem atribuir classificações etárias regionais separadamente.</p>"
       ],
       [
         "7. Terceiros",
-        "<p>O jogo usa dois serviços de terceiros: Google AdMob para anúncios e Google Play Games opcional. Ambos são regidos pelas políticas do Google. O jogo não contém SDKs de análises, relatórios de falhas, salvamento na nuvem, redes sociais ou compras. O Google Play pode tratar dados da loja e do dispositivo separadamente do jogo.</p>"
+        "<p>O jogo usa o Google AdMob para anúncios e oferece recursos opcionais do Google Play Games. O jogo não contém SDKs de análises, relatórios de falhas, salvamento na nuvem ou redes sociais. O Google Play pode tratar dados da loja e do dispositivo separadamente do jogo.</p><p>Quando há compras pagas no app, o Google Play processa o pagamento e gerencia seus dados de pagamento. O jogo pode usar os dados do produto e a confirmação da compra para entregar o que você comprou. A BieMTech não recebe os dados do seu cartão ou de outro meio de pagamento. O Google mantém os registros das transações conforme sua política de privacidade. <a href=\"https://policies.google.com/privacy\">Política de Privacidade da Google</a></p>"
       ],
       [
         "8. Retenção, segurança e exclusão",
@@ -425,8 +425,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "Stato",
     "status": "Disponibile su Google Play",
     "updated": "Ultimo aggiornamento",
-    "date": "2 novembre 2026",
-    "summary": "<strong>In breve:</strong> Word Wheel salva progressi e preferenze sul tuo dispositivo e non vende dati personali. Il gioco principale funziona offline. Sono presenti solo video pubblicitari con ricompensa che scegli di guardare, forniti da Google AdMob. Guardare gli annunci non è obbligatorio. L'accesso a Google Play Games e la classifica XP facoltativi usano il servizio Google solo quando scegli queste funzioni. Non sono presenti analisi o acquisti con denaro reale.",
+    "date": "12 dicembre 2026",
+    "summary": "<strong>In breve:</strong> Word Wheel salva progressi e preferenze sul tuo dispositivo e non vende dati personali. Il gioco principale funziona offline. Sono presenti solo video pubblicitari con ricompensa che scegli di guardare, forniti da Google AdMob. Guardare gli annunci non è obbligatorio. L'accesso a Google Play Games e la classifica XP facoltativi usano il servizio Google solo quando scegli queste funzioni. Google Play gestisce gli acquisti in-app facoltativi, quando disponibili.",
     "future": "<strong>Prima delle modifiche:</strong> Se una versione futura aggiungerà analisi, servizi online, segnalazioni di parole o un altro servizio di terze parti, questa informativa e le dichiarazioni dello store saranno aggiornate prima del rilascio della funzione.",
     "sections": [
       [
@@ -447,15 +447,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. Uso offline, connessione e autorizzazioni",
-        "<p>Il gioco principale funziona offline. Internet viene usato solo per:</p><ul><li>caricare i video pubblicitari;</li><li>mostrare il modulo di consenso;</li><li>fornire l'accesso a Google Play Games e la classifica XP facoltativi.</li></ul><p>Senza Internet, i pulsanti pubblicitari sono nascosti e il resto del gioco funziona normalmente. Il gioco non richiede accesso a posizione, fotocamera, microfono, contatti, foto, memoria esterna o altri dati sensibili del dispositivo. L'SDK pubblicitario usa l'autorizzazione AD_ID per leggere l'ID pubblicità Android.</p>"
+        "<p>Il gioco principale funziona offline. Internet viene usato per:</p><ul><li>caricare i video pubblicitari;</li><li>mostrare il modulo di consenso;</li><li>fornire l'accesso a Google Play Games e la classifica XP facoltativi;</li><li>gestire gli acquisti in-app quando disponibili.</li></ul><p>Senza Internet, i pulsanti pubblicitari sono nascosti e il resto del gioco funziona normalmente. Il gioco non richiede accesso a posizione, fotocamera, microfono, contatti, foto, memoria esterna o altri dati sensibili del dispositivo. L'SDK pubblicitario usa l'autorizzazione AD_ID per leggere l'ID pubblicità Android.</p>"
       ],
       [
         "6. Età e minori",
-        "<p>Word Wheel è destinato a giocatori <strong>dai 13 anni in su</strong> e non è rivolto ai bambini sotto i 13 anni. Non ci sono registrazione, chat, profili pubblici, contenuti degli utenti, gioco d'azzardo o acquisti con denaro reale. Gli store possono assegnare separatamente classificazioni di età regionali.</p>"
+        "<p>Word Wheel è destinato a giocatori <strong>dai 13 anni in su</strong> e non è rivolto ai bambini sotto i 13 anni. Non ci sono registrazione, chat, profili pubblici, contenuti degli utenti o gioco d'azzardo. Gli store possono assegnare separatamente classificazioni di età regionali.</p>"
       ],
       [
         "7. Terze parti",
-        "<p>Il gioco usa due servizi di terze parti: Google AdMob per la pubblicità e Google Play Games facoltativo. Entrambi sono regolati dalle norme di Google. Il gioco non contiene SDK di analisi, segnalazione degli arresti anomali, salvataggio cloud, social network o acquisti. Google Play può trattare dati dello store e del dispositivo separatamente dal gioco.</p>"
+        "<p>Il gioco usa Google AdMob per la pubblicità e offre funzionalità facoltative di Google Play Games. Il gioco non contiene SDK di analisi, segnalazione degli arresti anomali, salvataggio cloud o social network. Google Play può trattare dati dello store e del dispositivo separatamente dal gioco.</p><p>Quando sono disponibili acquisti in-app a pagamento, Google Play elabora il pagamento e gestisce i relativi dati. Il gioco può usare le informazioni sul prodotto e la conferma per consegnare ciò che hai acquistato. BieMTech non riceve i dati della carta né di altri metodi di pagamento. Google conserva i dati delle transazioni secondo le proprie norme sulla privacy. <a href=\"https://policies.google.com/privacy\">Norme sulla privacy di Google</a></p>"
       ],
       [
         "8. Conservazione, sicurezza ed eliminazione",
@@ -477,8 +477,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "الحالة",
     "status": "متاحة على Google Play",
     "updated": "آخر تحديث",
-    "date": "2 نوفمبر 2026",
-    "summary": "<strong>باختصار:</strong> تحفظ Word Wheel تقدمك وتفضيلاتك على جهازك ولا تبيع البيانات الشخصية. تعمل اللعبة الأساسية دون اتصال. تحتوي اللعبة فقط على إعلانات فيديو بمكافأة تختار مشاهدتها، وتعرضها Google AdMob. مشاهدة الإعلانات ليست إلزامية. يستخدم تسجيل الدخول الاختياري إلى Google Play Games ولوحة صدارة XP خدمة Google فقط عند اختيار هاتين الميزتين. لا توجد تحليلات أو مشتريات بأموال حقيقية.",
+    "date": "12 ديسمبر 2026",
+    "summary": "<strong>باختصار:</strong> تحفظ Word Wheel تقدمك وتفضيلاتك على جهازك ولا تبيع البيانات الشخصية. تعمل اللعبة الأساسية دون اتصال. تحتوي اللعبة فقط على إعلانات فيديو بمكافأة تختار مشاهدتها، وتعرضها Google AdMob. مشاهدة الإعلانات ليست إلزامية. يستخدم تسجيل الدخول الاختياري إلى Google Play Games ولوحة صدارة XP خدمة Google فقط عند اختيار هاتين الميزتين. يعالج Google Play عمليات الشراء الاختيارية داخل التطبيق عند إتاحتها.",
     "future": "<strong>قبل التغييرات:</strong> إذا أضيفت في إصدار لاحق تحليلات أو خدمات عبر الإنترنت أو الإبلاغ عن الكلمات أو خدمة أخرى تابعة لجهة خارجية، فستُحدّث هذه السياسة وإفصاحات المتجر قبل نشر الميزة.",
     "sections": [
       [
@@ -499,15 +499,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. الاستخدام دون اتصال والاتصال والأذونات",
-        "<p>تعمل اللعبة الأساسية دون اتصال. يُستخدم الإنترنت فقط من أجل:</p><ul><li>تحميل فيديوهات الإعلانات؛</li><li>عرض نموذج الموافقة؛</li><li>تسجيل الدخول الاختياري إلى Google Play Games ولوحة صدارة XP.</li></ul><p>عند عدم توفر الإنترنت تختفي أزرار الإعلانات ويعمل باقي اللعبة كالمعتاد. لا تطلب اللعبة الوصول إلى الموقع أو الكاميرا أو الميكروفون أو جهات الاتصال أو الصور أو التخزين الخارجي أو بيانات الجهاز الحساسة الأخرى. تستخدم حزمة الإعلانات إذن AD_ID لقراءة معرّف الإعلانات في Android.</p>"
+        "<p>تعمل اللعبة الأساسية دون اتصال. يُستخدم الإنترنت من أجل:</p><ul><li>تحميل فيديوهات الإعلانات؛</li><li>عرض نموذج الموافقة؛</li><li>تسجيل الدخول الاختياري إلى Google Play Games ولوحة صدارة XP;</li><li>معالجة عمليات الشراء داخل التطبيق عند إتاحتها.</li></ul><p>عند عدم توفر الإنترنت تختفي أزرار الإعلانات ويعمل باقي اللعبة كالمعتاد. لا تطلب اللعبة الوصول إلى الموقع أو الكاميرا أو الميكروفون أو جهات الاتصال أو الصور أو التخزين الخارجي أو بيانات الجهاز الحساسة الأخرى. تستخدم حزمة الإعلانات إذن AD_ID لقراءة معرّف الإعلانات في Android.</p>"
       ],
       [
         "6. العمر والأطفال",
-        "<p>Word Wheel مخصصة للاعبين <strong>من عمر 13 سنة فما فوق</strong> وليست موجهة للأطفال دون 13 سنة. لا تحتوي اللعبة على تسجيل أو دردشة أو ملف شخصي عام أو محتوى ينشئه المستخدمون أو مقامرة أو مشتريات بأموال حقيقية. قد تحدد المتاجر تصنيفات عمرية إقليمية بصورة منفصلة.</p>"
+        "<p>Word Wheel مخصصة للاعبين <strong>من عمر 13 سنة فما فوق</strong> وليست موجهة للأطفال دون 13 سنة. لا تحتوي اللعبة على تسجيل أو دردشة أو ملف شخصي عام أو محتوى ينشئه المستخدمون أو مقامرة. قد تحدد المتاجر تصنيفات عمرية إقليمية بصورة منفصلة.</p>"
       ],
       [
         "7. الجهات الخارجية",
-        "<p>تستخدم اللعبة خدمتين تابعتين لجهات خارجية: Google AdMob للإعلانات وGoogle Play Games اختياريًا. تخضع كلتاهما لسياسات Google. لا تحتوي اللعبة على حزم للتحليلات أو تقارير الأعطال أو الحفظ السحابي أو الشبكات الاجتماعية أو المشتريات. قد تعالج Google Play بيانات المتجر والجهاز بصورة منفصلة عن اللعبة.</p>"
+        "<p>تستخدم اللعبة Google AdMob للإعلانات وتوفر ميزات اختيارية من Google Play Games. لا تحتوي اللعبة على حزم للتحليلات أو تقارير الأعطال أو الحفظ السحابي أو الشبكات الاجتماعية. قد تعالج Google Play بيانات المتجر والجهاز بصورة منفصلة عن اللعبة.</p><p>عند إتاحة عمليات شراء مدفوعة داخل التطبيق، يعالج Google Play الدفع ويدير بياناته. قد تستخدم اللعبة معلومات المنتج وتأكيد الشراء لتسليم ما اشتريته. لا تتلقى BieMTech بيانات بطاقتك أو أي وسيلة دفع أخرى. تحتفظ Google بسجلات المعاملات وفقًا لسياسة خصوصيتها. <a href=\"https://policies.google.com/privacy\">سياسة خصوصية Google</a></p>"
       ],
       [
         "8. الاحتفاظ والأمان والحذف",
@@ -529,8 +529,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "状态",
     "status": "已在 Google Play 上线",
     "updated": "最后更新",
-    "date": "2026年11月2日",
-    "summary": "<strong>简而言之：</strong>Word Wheel 将您的进度和偏好保存在设备上，不出售个人数据。核心游戏可离线游玩。游戏仅包含由您自愿选择观看的激励视频广告，广告由 Google AdMob 提供。观看广告并非强制要求。只有当您选择可选的 Google Play Games 登录或 XP 排行榜功能时，才会使用 Google 服务。游戏没有分析功能或真实货币购买。",
+    "date": "2026年12月12日",
+    "summary": "<strong>简而言之：</strong>Word Wheel 将您的进度和偏好保存在设备上，不出售个人数据。核心游戏可离线游玩。游戏仅包含由您自愿选择观看的激励视频广告，广告由 Google AdMob 提供。观看广告并非强制要求。只有当您选择可选的 Google Play Games 登录或 XP 排行榜功能时，才会使用 Google 服务。可选的应用内购买在提供时由 Google Play 处理。",
     "future": "<strong>变更之前：</strong>如果未来版本添加分析功能、在线服务、词语问题反馈或其他第三方服务，我们将在该功能发布前更新本政策和应用商店声明。",
     "sections": [
       [
@@ -551,15 +551,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. 离线使用、连接与权限",
-        "<p>核心游戏可离线运行。互联网仅用于：</p><ul><li>加载广告视频；</li><li>显示同意表单；</li><li>提供可选的 Google Play Games 登录和 XP 排行榜。</li></ul><p>没有互联网连接时，广告按钮会隐藏，游戏的其余部分正常运行。游戏不请求访问位置、相机、麦克风、联系人、照片、外部存储或其他敏感设备数据。广告 SDK 使用 AD_ID 权限读取 Android 广告 ID。</p>"
+        "<p>核心游戏可离线运行。互联网用于：</p><ul><li>加载广告视频；</li><li>显示同意表单；</li><li>提供可选的 Google Play Games 登录和 XP 排行榜。</li><li>在提供应用内购买时处理购买。</li></ul><p>没有互联网连接时，广告按钮会隐藏，游戏的其余部分正常运行。游戏不请求访问位置、相机、麦克风、联系人、照片、外部存储或其他敏感设备数据。广告 SDK 使用 AD_ID 权限读取 Android 广告 ID。</p>"
       ],
       [
         "6. 年龄与儿童",
-        "<p>Word Wheel 面向<strong>13岁及以上</strong>玩家，不以13岁以下儿童为目标受众。游戏没有注册、聊天、公开资料、用户生成内容、赌博或真实货币购买。应用商店可能另行指定地区年龄分级。</p>"
+        "<p>Word Wheel 面向<strong>13岁及以上</strong>玩家，不以13岁以下儿童为目标受众。游戏没有注册、聊天、公开资料、用户生成内容或赌博。应用商店可能另行指定地区年龄分级。</p>"
       ],
       [
         "7. 第三方",
-        "<p>游戏使用两项第三方服务：用于广告的 Google AdMob，以及可选的 Google Play Games。两者均受 Google 政策约束。游戏没有分析、崩溃报告、云存档、社交网络或购买 SDK。Google Play 可能独立于游戏处理应用商店和设备数据。</p>"
+        "<p>游戏使用 Google AdMob 提供广告，并提供可选的 Google Play Games 功能。游戏没有分析、崩溃报告、云存档或社交网络 SDK。Google Play 可能独立于游戏处理应用商店和设备数据。</p><p>在提供付费应用内购买时，Google Play 处理付款并管理您的付款信息。游戏可以使用商品信息和购买确认向您提供所购内容。BieMTech 不会收到您的银行卡或其他付款方式的详细信息。Google 根据其隐私权政策保留交易记录。 <a href=\"https://policies.google.com/privacy\">Google 隐私权政策</a></p>"
       ],
       [
         "8. 保留、安全与删除",
@@ -581,8 +581,8 @@ const WORD_WHEEL_POLICY = {
     "statusLabel": "状態",
     "status": "Google Play で配信中",
     "updated": "最終更新",
-    "date": "2026年11月2日",
-    "summary": "<strong>要約：</strong>Word Wheel は進行状況と設定を端末に保存し、個人データを販売しません。基本ゲームはオフラインで遊べます。広告は Google AdMob が配信する、プレイヤーが任意で視聴するリワード動画広告のみです。広告の視聴は必須ではありません。任意の Google Play Games ログインとXPランキングは、それらの機能を選択した場合のみ Google のサービスを利用します。解析や実際のお金による購入はありません。",
+    "date": "2026年12月12日",
+    "summary": "<strong>要約：</strong>Word Wheel は進行状況と設定を端末に保存し、個人データを販売しません。基本ゲームはオフラインで遊べます。広告は Google AdMob が配信する、プレイヤーが任意で視聴するリワード動画広告のみです。広告の視聴は必須ではありません。任意の Google Play Games ログインとXPランキングは、それらの機能を選択した場合のみ Google のサービスを利用します。アプリ内購入が利用できる場合、任意の購入は Google Play が処理します。",
     "future": "<strong>変更の前に：</strong>将来のバージョンで解析、オンラインサービス、単語の問題報告、その他の第三者サービスを追加する場合、その機能の公開前に本ポリシーとストアの申告内容を更新します。",
     "sections": [
       [
@@ -603,15 +603,15 @@ const WORD_WHEEL_POLICY = {
       ],
       [
         "5. オフライン利用、接続、権限",
-        "<p>基本ゲームはオフラインで動作します。インターネットは次の目的でのみ使用します。</p><ul><li>広告動画の読み込み</li><li>同意フォームの表示</li><li>任意の Google Play Games ログインとXPランキングの提供</li></ul><p>インターネットに接続していない場合、広告ボタンは非表示となり、その他のゲーム機能は通常どおり動作します。ゲームは位置情報、カメラ、マイク、連絡先、写真、外部ストレージ、その他の機密性の高い端末データへのアクセスを要求しません。広告SDKは Android 広告IDを読み取るために AD_ID 権限を使用します。</p>"
+        "<p>基本ゲームはオフラインで動作します。インターネットは次の目的で使用します。</p><ul><li>広告動画の読み込み</li><li>同意フォームの表示</li><li>任意の Google Play Games ログインとXPランキングの提供</li><li>提供されている場合のアプリ内購入の処理</li></ul><p>インターネットに接続していない場合、広告ボタンは非表示となり、その他のゲーム機能は通常どおり動作します。ゲームは位置情報、カメラ、マイク、連絡先、写真、外部ストレージ、その他の機密性の高い端末データへのアクセスを要求しません。広告SDKは Android 広告IDを読み取るために AD_ID 権限を使用します。</p>"
       ],
       [
         "6. 年齢と子ども",
-        "<p>Word Wheel は<strong>13歳以上</strong>のプレイヤー向けであり、13歳未満の子どもを対象としていません。登録、チャット、公開プロフィール、ユーザー投稿、ギャンブル、実際のお金による購入はありません。ストアは地域ごとの年齢レーティングを別途設定する場合があります。</p>"
+        "<p>Word Wheel は<strong>13歳以上</strong>のプレイヤー向けであり、13歳未満の子どもを対象としていません。登録、チャット、公開プロフィール、ユーザー投稿、ギャンブルはありません。ストアは地域ごとの年齢レーティングを別途設定する場合があります。</p>"
       ],
       [
         "7. 第三者サービス",
-        "<p>ゲームは広告用の Google AdMob と任意の Google Play Games の2つの第三者サービスを使用します。いずれも Google のポリシーに従います。解析、クラッシュ報告、クラウド保存、ソーシャルネットワーク、購入のSDKは含まれていません。Google Play はゲームとは別にストアや端末のデータを処理する場合があります。</p>"
+        "<p>ゲームでは広告に Google AdMob を使用し、Google Play Games の機能を任意で利用できます。解析、クラッシュ報告、クラウド保存、ソーシャルネットワークのSDKは含まれていません。Google Play はゲームとは別にストアや端末のデータを処理する場合があります。</p><p>有料のアプリ内購入が利用できる場合、Google Play が決済を処理し、支払い情報を管理します。ゲームは、購入したコンテンツを提供するために商品情報と購入確認を使用することがあります。BieMTech はカード情報や他の支払い方法の詳細を受け取りません。Google は取引記録を自社のプライバシー ポリシーに従って保管します。 <a href=\"https://policies.google.com/privacy\">Google プライバシー ポリシー</a></p>"
       ],
       [
         "8. 保持、安全性、削除",

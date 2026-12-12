@@ -5,7 +5,7 @@
 .policy-header .detail-icon { margin: 0 auto 20px; }
 .policy-header h1 { margin-bottom: 12px; font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; }
 .policy-header p { color: #dacddc; overflow-wrap: anywhere; }
-.policy-copy { padding-bottom: 24px; }
+.policy-copy { padding-bottom: 24px; overflow-wrap: anywhere; }
 .policy-copy section { margin-bottom: 14px; }
 .policy-copy h2 { color: var(--accent); }
 .policy-copy p + p { margin-top: 10px; }

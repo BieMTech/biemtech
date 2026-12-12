@@ -11,7 +11,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "A Growing Challenge", f3_desc: "Warm-up puzzles introduce the rhythm before larger wheels and denser boards gradually ask for deeper word knowledge.",
     f4_title: "Geodes, Tools and Rewards", f4_desc: "Complete levels to crack geodes, earn crystals, collect hints and picks, and keep difficult boards moving.",
     f5_title: "Collect Beautiful Worlds", f5_desc: "Unlock 50 painted location cards—from Baku and London to natural wonders and imagined destinations—and play against your favorites.",
-    f6_title: "Offline Core, Optional Leaderboard", f6_desc: "Core play works offline. Google AdMob rewarded video ads and the Google Play Games XP leaderboard are optional. There are no analytics or real-money purchases.",
+    f6_title: "Offline Core, Optional Leaderboard", f6_desc: "Core play works offline. Google AdMob rewarded video ads and the Google Play Games XP leaderboard are optional. The game uses no analytics SDK.",
     meta_developer: "Developer", meta_platform: "Platform", meta_status: "Status", meta_category: "Category", meta_age: "Audience", meta_contact: "Contact", category: "Word Puzzle", age: "Ages 13 and up · General-audience game", footer_home: "Home"
   },
   az: {
@@ -26,7 +26,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Tədricən artan çətinlik", f3_desc: "İsinmə tapmacaları ritmi öyrədir, sonra daha böyük çarxlar və sıx lövhələr daha dərin söz ehtiyatı tələb edir.",
     f4_title: "Geodlar, alətlər və mükafatlar", f4_desc: "Səviyyələri bitir, geodları sındır, kristal, ipucu və seçim alətləri qazanaraq çətin lövhələrdə irəlilə.",
     f5_title: "Gözəl dünyaları topla", f5_desc: "Bakı və Londondan təbiət möcüzələri və xəyali məkanlara qədər 50 rəsmli məkan kartını aç və sevdiyin fonda oyna.",
-    f6_title: "Oflayn oyun, istəyə bağlı lider cədvəli", f6_desc: "Əsas oyun oflayn işləyir. Google AdMob mükafatlı video reklamları və Google Play Games XP lider cədvəli istəyə bağlıdır. Analitika və real pulla alış yoxdur.",
+    f6_title: "Oflayn oyun, istəyə bağlı lider cədvəli", f6_desc: "Əsas oyun oflayn işləyir. Google AdMob mükafatlı video reklamları və Google Play Games XP lider cədvəli istəyə bağlıdır. Oyun analitika SDK-sından istifadə etmir.",
     meta_developer: "Tərtibatçı", meta_platform: "Platforma", meta_status: "Status", meta_category: "Kateqoriya", meta_age: "Auditoriya", meta_contact: "Əlaqə", category: "Söz Tapmacası", age: "13 yaş və yuxarı üçün · Ümumi auditoriya oyunu", footer_home: "Ana səhifə"
   },
   ru: {
@@ -41,7 +41,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Постепенное усложнение", f3_desc: "Разминка знакомит с ритмом, а затем большие колёса и плотные поля требуют всё более глубокого словарного запаса.",
     f4_title: "Жеоды, инструменты и награды", f4_desc: "Проходите уровни, раскалывайте жеоды, получайте кристаллы, подсказки и открытия слов.",
     f5_title: "Коллекция красивых миров", f5_desc: "Откройте 50 рисованных локаций — от Баку и Лондона до чудес природы и воображаемых мест — и играйте на любимом фоне.",
-    f6_title: "Офлайн-игра и дополнительный рейтинг", f6_desc: "Основная игра работает офлайн. Видеореклама с вознаграждением Google AdMob и рейтинг XP Google Play Games необязательны. Аналитики и покупок за реальные деньги нет.",
+    f6_title: "Офлайн-игра и дополнительный рейтинг", f6_desc: "Основная игра работает офлайн. Видеореклама с вознаграждением Google AdMob и рейтинг XP Google Play Games необязательны. Игра не использует SDK аналитики.",
     meta_developer: "Разработчик", meta_platform: "Платформа", meta_status: "Статус", meta_category: "Категория", meta_age: "Аудитория", meta_contact: "Контакт", category: "Словесная головоломка", age: "Для игроков от 13 лет · Игра для широкой аудитории", footer_home: "Главная"
   },
   tr: {
@@ -56,7 +56,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Giderek büyüyen meydan okuma", f3_desc: "Isınma bulmacaları ritmi öğretir; sonra daha büyük çarklar ve yoğun tahtalar daha derin kelime bilgisi ister.",
     f4_title: "Jeotlar, araçlar ve ödüller", f4_desc: "Seviyeleri bitir, jeotları kır, kristal, ipucu ve kelime açma araçları kazan.",
     f5_title: "Güzel dünyaları biriktir", f5_desc: "Bakü ve Londra'dan doğa harikaları ile hayali yerlere uzanan 50 resimli konum kartını aç ve favori arka planında oyna.",
-    f6_title: "Çevrimdışı oyun, isteğe bağlı liderlik tablosu", f6_desc: "Ana oyun çevrimdışı çalışır. Google AdMob ödüllü video reklamları ve Google Play Games XP liderlik tablosu isteğe bağlıdır. Analiz veya gerçek parayla satın alma yoktur.",
+    f6_title: "Çevrimdışı oyun, isteğe bağlı liderlik tablosu", f6_desc: "Ana oyun çevrimdışı çalışır. Google AdMob ödüllü video reklamları ve Google Play Games XP liderlik tablosu isteğe bağlıdır. Oyun analiz SDK’sı kullanmaz.",
     meta_developer: "Geliştirici", meta_platform: "Platform", meta_status: "Durum", meta_category: "Kategori", meta_age: "Kitle", meta_contact: "İletişim", category: "Kelime Bulmacası", age: "13 yaş ve üzeri için · Genel kitleye yönelik oyun", footer_home: "Ana sayfa"
   },
   de: {
@@ -71,7 +71,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Wachsende Herausforderung", f3_desc: "Einstiegsrätsel führen in den Rhythmus ein, bevor größere Räder und dichtere Bretter einen tieferen Wortschatz verlangen.",
     f4_title: "Geoden, Werkzeuge und Belohnungen", f4_desc: "Schließe Level ab, öffne Geoden und verdiene Kristalle, Hinweise sowie Hilfswerkzeuge.",
     f5_title: "Schöne Welten sammeln", f5_desc: "Schalte 50 gemalte Ortskarten frei — von Baku und London bis zu Naturwundern und Fantasiezielen — und spiele vor deinen Favoriten.",
-    f6_title: "Offline-Spiel und optionale Bestenliste", f6_desc: "Das Hauptspiel funktioniert offline. Google-AdMob-Videoanzeigen mit Belohnung und die Google-Play-Games-XP-Bestenliste sind optional. Es gibt keine Analysen oder Käufe mit echtem Geld.",
+    f6_title: "Offline-Spiel und optionale Bestenliste", f6_desc: "Das Hauptspiel funktioniert offline. Google-AdMob-Videoanzeigen mit Belohnung und die Google-Play-Games-XP-Bestenliste sind optional. Das Spiel verwendet kein Analyse-SDK.",
     meta_developer: "Entwickler", meta_platform: "Plattform", meta_status: "Status", meta_category: "Kategorie", meta_age: "Zielgruppe", meta_contact: "Kontakt", category: "Worträtsel", age: "Ab 13 Jahren · Spiel für ein allgemeines Publikum", footer_home: "Startseite"
   },
   fr: {
@@ -86,7 +86,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Un défi progressif", f3_desc: "Les premières énigmes enseignent le rythme avant que des roues plus grandes et des grilles plus denses sollicitent davantage le vocabulaire.",
     f4_title: "Géodes, outils et récompenses", f4_desc: "Terminez des niveaux, ouvrez des géodes et gagnez des cristaux, des indices et des outils pour avancer.",
     f5_title: "Collectionnez de beaux mondes", f5_desc: "Débloquez 50 cartes illustrées — de Bakou et Londres aux merveilles naturelles et destinations imaginaires — et jouez sur vos décors préférés.",
-    f6_title: "Jeu hors ligne et classement facultatif", f6_desc: "Le jeu principal fonctionne hors ligne. Les vidéos publicitaires avec récompense Google AdMob et le classement XP Google Play Games sont facultatifs. Il n'y a ni analyse ni achat en argent réel.",
+    f6_title: "Jeu hors ligne et classement facultatif", f6_desc: "Le jeu principal fonctionne hors ligne. Les vidéos publicitaires avec récompense Google AdMob et le classement XP Google Play Games sont facultatifs. Le jeu n’utilise pas de SDK d’analyse.",
     meta_developer: "Développeur", meta_platform: "Plateforme", meta_status: "Statut", meta_category: "Catégorie", meta_age: "Public", meta_contact: "Contact", category: "Jeu de mots", age: "À partir de 13 ans · Jeu pour le grand public", footer_home: "Accueil"
   },
   es: {
@@ -101,7 +101,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Un reto creciente", f3_desc: "Los puzles iniciales enseñan el ritmo antes de que ruedas mayores y tableros más densos exijan más vocabulario.",
     f4_title: "Geodas, herramientas y premios", f4_desc: "Completa niveles, abre geodas y consigue cristales, pistas y herramientas para seguir avanzando.",
     f5_title: "Colecciona mundos hermosos", f5_desc: "Desbloquea 50 tarjetas ilustradas —de Bakú y Londres a maravillas naturales y destinos imaginarios— y juega con tus fondos favoritos.",
-    f6_title: "Juego offline y clasificación opcional", f6_desc: "El juego principal funciona sin conexión. Los vídeos publicitarios con recompensa de Google AdMob y la clasificación de XP de Google Play Games son opcionales. No hay analíticas ni compras con dinero real.",
+    f6_title: "Juego offline y clasificación opcional", f6_desc: "El juego principal funciona sin conexión. Los vídeos publicitarios con recompensa de Google AdMob y la clasificación de XP de Google Play Games son opcionales. El juego no utiliza un SDK de analíticas.",
     meta_developer: "Desarrollador", meta_platform: "Plataforma", meta_status: "Estado", meta_category: "Categoría", meta_age: "Público", meta_contact: "Contacto", category: "Puzle de palabras", age: "A partir de 13 años · Juego para público general", footer_home: "Inicio"
   },
   pt: {
@@ -116,7 +116,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Um desafio crescente", f3_desc: "Os primeiros desafios ensinam o ritmo antes de rodas maiores e tabuleiros mais densos exigirem um vocabulário mais amplo.",
     f4_title: "Geodos, ferramentas e prêmios", f4_desc: "Conclua níveis, abra geodos e ganhe cristais, dicas e ferramentas para continuar avançando.",
     f5_title: "Colecione belos mundos", f5_desc: "Desbloqueie 50 cartões ilustrados — de Baku e Londres a maravilhas naturais e destinos imaginários — e jogue com seus fundos favoritos.",
-    f6_title: "Jogo offline e placar opcional", f6_desc: "O jogo principal funciona offline. Os vídeos de anúncios com recompensa do Google AdMob e o placar de XP do Google Play Games são opcionais. Não há análises nem compras com dinheiro real.",
+    f6_title: "Jogo offline e placar opcional", f6_desc: "O jogo principal funciona offline. Os vídeos de anúncios com recompensa do Google AdMob e o placar de XP do Google Play Games são opcionais. O jogo não usa SDK de análises.",
     meta_developer: "Desenvolvedor", meta_platform: "Plataforma", meta_status: "Status", meta_category: "Categoria", meta_age: "Público", meta_contact: "Contato", category: "Jogo de palavras", age: "Para jogadores a partir de 13 anos · Jogo para o público geral", footer_home: "Início"
   },
   it: {
@@ -131,7 +131,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "Una sfida crescente", f3_desc: "I primi rompicapi insegnano il ritmo, poi ruote più grandi e schemi più fitti richiedono un vocabolario più profondo.",
     f4_title: "Geodi, strumenti e premi", f4_desc: "Completa i livelli, apri i geodi e ottieni cristalli, suggerimenti e strumenti per continuare.",
     f5_title: "Colleziona splendidi mondi", f5_desc: "Sblocca 50 carte illustrate — da Baku e Londra alle meraviglie naturali e ai luoghi immaginari — e gioca sui tuoi sfondi preferiti.",
-    f6_title: "Gioco offline e classifica facoltativa", f6_desc: "Il gioco principale funziona offline. I video pubblicitari con ricompensa di Google AdMob e la classifica XP di Google Play Games sono facoltativi. Non ci sono analisi o acquisti con denaro reale.",
+    f6_title: "Gioco offline e classifica facoltativa", f6_desc: "Il gioco principale funziona offline. I video pubblicitari con ricompensa di Google AdMob e la classifica XP di Google Play Games sono facoltativi. Il gioco non usa SDK di analisi.",
     meta_developer: "Sviluppatore", meta_platform: "Piattaforma", meta_status: "Stato", meta_category: "Categoria", meta_age: "Pubblico", meta_contact: "Contatto", category: "Rompicapo di parole", age: "Dai 13 anni in su · Gioco per il pubblico generale", footer_home: "Home"
   },
   ar: {
@@ -146,7 +146,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "تحدٍ يتطور تدريجياً", f3_desc: "تعرّفك الألغاز الأولى على الإيقاع قبل أن تتطلب العجلات الأكبر واللوحات الأكثر كثافة حصيلة لغوية أعمق.",
     f4_title: "جيود وأدوات ومكافآت", f4_desc: "أكمل المراحل وافتح الجيود واكسب البلورات والتلميحات وأدوات فتح الكلمات.",
     f5_title: "اجمع عوالم جميلة", f5_desc: "افتح 50 بطاقة مواقع مرسومة — من باكو ولندن إلى عجائب الطبيعة والوجهات الخيالية — والعب بخلفياتك المفضلة.",
-    f6_title: "لعب دون اتصال ولوحة اختيارية", f6_desc: "تعمل اللعبة الأساسية دون اتصال. إعلانات الفيديو بمكافأة من Google AdMob ولوحة صدارة XP في Google Play Games اختياريتان. لا توجد تحليلات أو مشتريات بأموال حقيقية.",
+    f6_title: "لعب دون اتصال ولوحة اختيارية", f6_desc: "تعمل اللعبة الأساسية دون اتصال. إعلانات الفيديو بمكافأة من Google AdMob ولوحة صدارة XP في Google Play Games اختياريتان. لا تستخدم اللعبة حزمة SDK للتحليلات.",
     meta_developer: "المطور", meta_platform: "المنصة", meta_status: "الحالة", meta_category: "الفئة", meta_age: "الجمهور", meta_contact: "التواصل", category: "لغز كلمات", age: "للأعمار من 13 سنة فما فوق · لعبة للجمهور العام", footer_home: "الرئيسية"
   },
   zh: {
@@ -161,7 +161,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "逐步提升的挑战", f3_desc: "热身谜题先帮助你掌握节奏，随后更大的字母轮和更密集的棋盘将考验更深的词汇量。",
     f4_title: "晶洞、工具与奖励", f4_desc: "完成关卡、打开晶洞，并获得水晶、提示和开词工具。",
     f5_title: "收藏美丽世界", f5_desc: "解锁50张地点插画卡，从巴库、伦敦到自然奇观与幻想目的地，并在喜爱的背景中游玩。",
-    f6_title: "离线核心，可选排行榜", f6_desc: "核心游戏可离线游玩。Google AdMob 激励视频广告和 Google Play Games XP 排行榜均为可选功能。没有分析功能或真实货币购买。",
+    f6_title: "离线核心，可选排行榜", f6_desc: "核心游戏可离线游玩。Google AdMob 激励视频广告和 Google Play Games XP 排行榜均为可选功能。游戏未使用分析 SDK。",
     meta_developer: "开发者", meta_platform: "平台", meta_status: "状态", meta_category: "类别", meta_age: "受众", meta_contact: "联系", category: "文字谜题", age: "适合13岁及以上玩家 · 面向普通用户的游戏", footer_home: "首页"
   },
   ja: {
@@ -176,7 +176,7 @@ const WORD_WHEEL_I18N = {
     f3_title: "少しずつ深まる挑戦", f3_desc: "最初のパズルでリズムを学び、やがて大きなホイールと密なボードがより深い語彙力を試します。",
     f4_title: "ジオード、道具、報酬", f4_desc: "レベルをクリアしてジオードを開き、クリスタル、ヒント、単語を開く道具を手に入れましょう。",
     f5_title: "美しい世界を集める", f5_desc: "バクーやロンドンから自然の驚異、空想の目的地まで、50枚のロケーションカードを開き、お気に入りの背景で遊べます。",
-    f6_title: "オフライン本編と任意のランキング", f6_desc: "基本ゲームはオフラインで遊べます。Google AdMob のリワード動画広告と Google Play Games のXPランキングは任意です。解析や実際のお金による購入はありません。",
+    f6_title: "オフライン本編と任意のランキング", f6_desc: "基本ゲームはオフラインで遊べます。Google AdMob のリワード動画広告と Google Play Games のXPランキングは任意です。ゲームでは解析 SDK を使用していません。",
     meta_developer: "開発者", meta_platform: "プラットフォーム", meta_status: "状態", meta_category: "カテゴリー", meta_age: "対象", meta_contact: "連絡先", category: "ワードパズル", age: "13歳以上向け · 一般向けゲーム", footer_home: "ホーム"
   }
 };
