@@ -1,5 +1,6 @@
 (() => {
   const copy = {
+    ...NOTIK_POLICY_TRANSLATIONS,
     az: {
       back: "← BieMTech Məxfilik Siyasətləri", subtitle: "Məxfilik siyasəti", date: "Qüvvəyə minmə tarixi: 15 dekabr 2026", appMeta: "Tərtibatçı: BieMTech · Android paketi:",
       summary: "Qeydlər və əlavələr cihazınızda saxlanılır. Android tətbiqi reklam üçün Google AdMob-dan, istəyə bağlı Premium alışları üçün Google Play-dən istifadə edir. Paylaşma, ixrac və cihaz ehtiyat nüsxələri aşağıda izah edilir.",
@@ -26,23 +27,51 @@
       h7: "7. Cihaz ehtiyat nüsxələri və köçürmə", b7: "Android tətbiqi əməliyyat sistemi ehtiyat nüsxəsinə icazə verir. Android versiyanızdan, cihaz istehsalçısından və ehtiyat nüsxə ayarlarınızdan asılı olaraq sistem tətbiq məlumatlarını Google və ya cihaz təminatçınız vasitəsilə ehtiyat nüsxələyə və ya köçürə bilər. Bu, Notik-in əl ilə JSON ixracından ayrıdır və BieMTech bulud xidməti deyil. Ehtiyat nüsxəni, bərpanı və silinməni cihaz və ya ehtiyat nüsxə təminatçınızın ayarlarından idarə edin.",
       h8: "8. Xidmətlər, dəstək və bu sayt", b8: "Android tətbiqi reklam göstərmək üçün Google AdMob-dan, istəyə bağlı Premium alışlarını emal etmək üçün Google Play-dən istifadə edir. Google və onun tərəfdaşları reklamları göstərmək, ölçmək və qorumaq üçün cihaz və reklam identifikatorlarını, IP ünvanını və təxmini məkanı, reklamla qarşılıqlı əlaqələri və diaqnostika məlumatlarını tətbiq olunan seçimlərə uyğun emal edə bilər. Google Play alış və abunə məlumatlarını öz qaydalarına uyğun emal edir. BieMTech ödəniş kartı məlumatlarınızı almır. Tələb olunan hallarda reklam məxfiliyi seçimləri Ayarlarda və ya Premium bölməsində açılır. Premium reklamları söndürür. İstəyinizlə mükafatlı reklama baxaraq həmin cihazda 24 saatlıq Premium əldə edə bilərsiniz. BieMTech qeyd məzmununuzu satmır.",
       b8Web: "Dəstəyə e-poçt göndərdiyinizdə müraciətə cavab vermək üçün ünvanınızı, mesajınızı və əlavələrinizi alırıq. Tətbiq olunan saxlanma tələbləri nəzərə alınmaqla yazışmaların silinməsini istəyə bilərsiniz. Bu sayt GitHub Pages-də yerləşir və hostinq IP ünvanı və brauzer məlumatları kimi adi sorğu məlumatlarını alır. Sayt seçilmiş dili brauzerdə saxlayır. Cihaz ehtiyat nüsxəsi, hostinq, e-poçt və paylaşma xidmətlərinin öz məxfilik siyasətləri var.",
+      googlePrivacy: "Google Məxfilik Siyasəti",
       github: "GitHub Məxfilik Bəyanatı", h9: "9. Uşaqlar", b9: "Notik ümumi təyinatlı qeyd dəftəridir. İstifadəçinin yaşını istəmir, uşaq profilləri yaratmır və uşaqların qeyd məzmununu BieMTech serverlərində bilərəkdən toplamır. Valideyn və ya qəyyum dəstək vasitəsilə bizə göndərilən şəxsi məlumatla bağlı narahatdırsa, müraciətə baxmağımız üçün bizimlə əlaqə saxlaya bilər.",
       h10: "10. Dəyişikliklər və əlaqə", b10: "Notik hazırlanma mərhələsindədir və ictimai buraxılışa qədər funksiyalar dəyişə bilər. Məlumatlarla işləmə dəyişdikdə bu siyasəti və qüvvəyə minmə tarixini yeniləyəcəyik. Məxfilik, dəstək və ya silinmə müraciətləri üçün BieMTech ilə əlaqə saxlayın:",
       app: "Notik tətbiq səhifəsi", home: "Ana səhifə"
     }
   };
-  copy.en = Object.fromEntries([...document.querySelectorAll("[data-copy]")].map(el => [el.dataset.copy, el.textContent]));
+  const copyElements = [...document.querySelectorAll("[data-copy]")];
+  copy.en = Object.fromEntries(copyElements.map(element => [element.dataset.copy, element.textContent]));
+
   const select = document.getElementById("lang-select");
-  let saved = (navigator.language || "en").slice(0, 2);
-  try { saved = localStorage.getItem("site_lang") || saved; } catch (_) {}
-  function setLanguage(lang, persist = false) {
-    const selected = copy[lang] ? lang : "en";
+  const languageLabels = {
+    en: "Language",
+    az: "Dil",
+    ru: "Язык",
+    tr: "Dil",
+    de: "Sprache",
+    fr: "Langue",
+    es: "Idioma",
+    pt: "Idioma",
+    it: "Lingua",
+    ar: "اللغة",
+    zh: "语言",
+    ja: "言語",
+  };
+
+  function setLanguage(language) {
+    const selected = Object.hasOwn(copy, language) ? language : "en";
+    const translation = copy[selected];
     document.documentElement.lang = selected;
-    document.documentElement.dir = "ltr";
+    document.documentElement.dir = selected === "ar" ? "rtl" : "ltr";
+    document.title = `Notik — ${translation.subtitle} — BieMTech`;
     select.value = selected;
-    document.querySelectorAll("[data-copy]").forEach(el => { el.textContent = copy[selected][el.dataset.copy]; });
-    if (persist) { try { localStorage.setItem("site_lang", selected); } catch (_) {} }
+    select.setAttribute("aria-label", languageLabels[selected]);
+    copyElements.forEach((element) => {
+      element.textContent = translation[element.dataset.copy];
+    });
   }
-  setLanguage(saved);
-  select.addEventListener("change", event => setLanguage(event.target.value, true));
+
+  let savedLanguage;
+  try { savedLanguage = localStorage.getItem("site_lang"); } catch (_) {}
+  const browserLanguage = (navigator.language || "en").slice(0, 2).toLowerCase();
+  setLanguage(Object.hasOwn(copy, savedLanguage) ? savedLanguage : browserLanguage);
+
+  select.addEventListener("change", () => {
+    setLanguage(select.value);
+    try { localStorage.setItem("site_lang", select.value); } catch (_) {}
+  });
 })();

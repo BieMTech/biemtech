@@ -14,8 +14,8 @@
       body { margin: 0; color: var(--text); background: radial-gradient(circle at 80% 0, #25465c, transparent 32rem), var(--bg); font: 16px/1.75 system-ui, -apple-system, "Segoe UI", sans-serif; }
       a { color: var(--accent); text-underline-offset: 3px; }
       .shell { width: min(840px, calc(100% - 36px)); margin: auto; }
-      .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 25px 0; }
-      .back { color: var(--muted); text-decoration: none; font-weight: 700; }
+      .topbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 16px; padding: 25px 0; direction: ltr; }
+      .back { color: var(--muted); text-decoration: none; font-weight: 700; overflow-wrap: anywhere; }
       select { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; color: var(--text); background: var(--panel); font: inherit; }
       header { padding: 24px 0 34px; border-bottom: 1px solid var(--line); }
       .title-row { display: flex; align-items: center; gap: 18px; }
@@ -29,7 +29,7 @@
       h2 { margin: 0 0 10px; color: var(--accent); font-size: 1.2rem; }
       p { margin: 0 0 13px; }
       p:last-child { margin-bottom: 0; }
-      ul { margin: 10px 0 15px; padding-left: 23px; }
+      ul { margin: 10px 0 15px; padding-inline-start: 23px; }
       li { margin-bottom: 9px; }
       code { overflow-wrap: anywhere; font-size: .92em; }
       footer { padding: 25px 0 34px; color: var(--muted); font-size: .9rem; }
@@ -38,10 +38,26 @@
   </head>
   <body>
     <div class="shell">
-      <div class="topbar"><a class="back" href="../index.html" data-copy="back">← BieMTech Privacy Policies</a><select id="lang-select" aria-label="Language"><option value="en">EN</option><option value="az">AZ</option></select></div>
+      <div class="topbar">
+        <a class="back" href="../index.html" data-copy="back" dir="auto">← BieMTech Privacy Policies</a>
+        <select id="lang-select" aria-label="Language">
+          <option value="en">🇬🇧 EN</option>
+          <option value="az">🇦🇿 AZ</option>
+          <option value="ru">🇷🇺 RU</option>
+          <option value="tr">🇹🇷 TR</option>
+          <option value="de">🇩🇪 DE</option>
+          <option value="fr">🇫🇷 FR</option>
+          <option value="es">🇪🇸 ES</option>
+          <option value="pt">🇵🇹 PT</option>
+          <option value="it">🇮🇹 IT</option>
+          <option value="ar">🇸🇦 AR</option>
+          <option value="zh">🇨🇳 ZH</option>
+          <option value="ja">🇯🇵 JA</option>
+        </select>
+      </div>
       <header>
         <div class="title-row"><img src="../../img/notik-icon.png" alt="Notik" width="76" height="76" /><div><h1>Notik</h1><p class="subtitle" data-copy="subtitle">Privacy Policy</p></div></div>
-        <p class="meta"><span data-copy="date">Effective date: December 15, 2026</span><br /><span data-copy="appMeta">Developer: BieMTech · Android package:</span> <code>com.biemtech.notepad</code></p>
+        <p class="meta"><span data-copy="date">Effective date: December 15, 2026</span><br /><span data-copy="appMeta">Developer: BieMTech · Android package:</span> <code dir="ltr">com.biemtech.notepad</code></p>
         <p class="summary" data-copy="summary">Notes and attachments are stored on your device. The Android app uses Google AdMob for advertising and Google Play for optional Premium purchases. Sharing, exports and device backups are described below.</p>
         <a href="#delete-data" data-copy="deletionLink">How to delete your data</a>
       </header>
@@ -63,12 +79,13 @@
         <section id="delete-data"><h2 data-copy="h5">5. Retention and deletion</h2><p data-copy="b5">Notes remain on your device until you remove them. Deleted notes first go to Trash. You can restore them or delete them permanently there. By default, notes in Trash expire after 30 days; Settings lets you choose 7, 14, 30, 60, or 90 days. Expired notes and their attached media are removed when the app next starts.</p><p data-copy="b5All">To remove the local notebook and preferences, clear Notik's app data in Android settings or clear the site's stored data in your browser. Uninstalling normally removes local app data, but exported files, copies shared with other apps, and system backups may remain. Delete those separately through the relevant device, backup, or service settings.</p><p data-copy="b5Account">Notik has no user accounts to delete. BieMTech cannot remotely read, recover, or delete notes kept only on your device. For help with data deletion, contact info@biemtech.com.</p></section>
         <section><h2 data-copy="h6">6. PIN locks and security</h2><p data-copy="b6">The optional PIN lock controls access within the app. It does not encrypt the notes, attached media, or exported backups. Your device's security and backup settings also affect protection. Use a device screen lock and take care when sharing files or lending access to your device.</p></section>
         <section><h2 data-copy="h7">7. Device backups and transfer</h2><p data-copy="b7">The Android app allows operating-system backup. Depending on your Android version, device manufacturer, and backup settings, the system may back up or transfer app data through Google or your device provider. This is separate from Notik's manual JSON export and is not a BieMTech cloud service. Manage backup, restore, and deletion through your device or backup provider's settings.</p></section>
-        <section><h2 data-copy="h8">8. Services, support, and this website</h2><p data-copy="b8">The Android app uses Google AdMob to display ads and Google Play to process optional Premium purchases. Google and its partners may process device and advertising identifiers, IP address and approximate location, ad interactions and diagnostics to deliver, measure and protect ads, subject to applicable choices. Google Play processes purchase and subscription information under its own policies. BieMTech does not receive your payment card details. Applicable ad privacy choices can be opened in Settings or Premium when required. Premium removes ads. You may also choose to watch a rewarded ad for 24 hours of Premium on the device. BieMTech does not sell your note content.</p><p data-copy="b8Web">If you email support, we receive your address, message and attachments to respond to your request. You may ask us to delete support correspondence, subject to applicable retention requirements. This site is hosted on GitHub Pages, which receives ordinary web request information such as IP address and browser details. The site stores your selected language in your browser. Device backup, hosting, email and sharing providers have their own privacy policies.</p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-copy="github">GitHub Privacy Statement</a></p></section>
-        <p><a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></p><section><h2 data-copy="h9">9. Children</h2><p data-copy="b9">Notik is a general-purpose notebook. It does not request a user's age, create child profiles, or intentionally collect children's note content on BieMTech servers. If a parent or guardian is concerned about personal information sent to us through support, contact us so we can review and address the request.</p></section>
+        <section><h2 data-copy="h8">8. Services, support, and this website</h2><p data-copy="b8">The Android app uses Google AdMob to display ads and Google Play to process optional Premium purchases. Google and its partners may process device and advertising identifiers, IP address and approximate location, ad interactions and diagnostics to deliver, measure and protect ads, subject to applicable choices. Google Play processes purchase and subscription information under its own policies. BieMTech does not receive your payment card details. Applicable ad privacy choices can be opened in Settings or Premium when required. Premium removes ads. You may also choose to watch a rewarded ad for 24 hours of Premium on the device. BieMTech does not sell your note content.</p><p data-copy="b8Web">If you email support, we receive your address, message and attachments to respond to your request. You may ask us to delete support correspondence, subject to applicable retention requirements. This site is hosted on GitHub Pages, which receives ordinary web request information such as IP address and browser details. The site stores your selected language in your browser. Device backup, hosting, email and sharing providers have their own privacy policies.</p><p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-copy="github">GitHub Privacy Statement</a> · <a href="https://policies.google.com/privacy" data-copy="googlePrivacy">Google Privacy Policy</a> · <a href="https://support.google.com/admob/answer/6128543">Google AdMob</a></p></section>
+        <section><h2 data-copy="h9">9. Children</h2><p data-copy="b9">Notik is a general-purpose notebook. It does not request a user's age, create child profiles, or intentionally collect children's note content on BieMTech servers. If a parent or guardian is concerned about personal information sent to us through support, contact us so we can review and address the request.</p></section>
         <section><h2 data-copy="h10">10. Changes and contact</h2><p data-copy="b10">Notik is in development, and features may change before public release. We will revise this policy and its effective date when data handling changes. For privacy questions, support, or deletion requests, contact BieMTech:</p><p><a href="mailto:info@biemtech.com">info@biemtech.com</a></p></section>
       </main>
       <footer>© 2026 BieMTech · <a href="../../notik.html" data-copy="app">Notik application page</a> · <a href="../../index.html" data-copy="home">Home</a></footer>
     </div>
-    <script src="privacy.js"></script>
+    <script src="policy-i18n.js"></script>
+    <script src="privacy.js?v=2"></script>
   </body>
 </html>
