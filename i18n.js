@@ -190,7 +190,7 @@ const I18N = {
     hero_cta2: "Əlaqə saxla",
     stat_founders: "Qurucu",
     stat_app: "Canlı Tətbiqlər",
-    stat_passion: "Ehtiras",
+    stat_passion: "Həvəs",
     strip_founded: "Qurucuları",
     strip_brothers: "Öz inandıqları məhsullar yaradan qardaşlar",
     strip_sub: "3–10 yaş üçün əyləncəli riyaziyyat öyrənməsi",
