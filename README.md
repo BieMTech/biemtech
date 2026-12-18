@@ -22,19 +22,20 @@ Official web presence of **BieMTech**, an independent app studio founded by **Ba
 | `dark-alive.html`         | Live Wallpaper: Dark Horror app page            |
 | `penguin-sled-rush.html`  | Penguin Sled: Aurora Run app page                |
 | `style.css`               | Shared stylesheet for all pages                  |
-| `coil.html`               | Coil game page (in development)                 |
+| `coil.html`               | Coil: Offline Snake Game app page               |
 | `kurikulum.html`          | Kurikulum Dəftəri teacher exam preparation page  |
 
 ## Apps
 
 ### Notik
 
-A personal notebook with rich-text notes, checklists, drawings, voice notes, local reminders, and PDF/text/JSON exports. Currently in development; no public store download is advertised. The current app stores its notebook locally and does not require an account.
+A personal notebook with rich-text notes, checklists, drawings, voice notes, local reminders, and PDF/text/JSON exports. Available on Google Play. The current app stores its notebook locally and does not require an account.
 
 - App page: https://biemtech.com/notik.html
 - Android package: `com.biemtech.notepad`
+- Google Play: https://play.google.com/store/apps/details?id=com.biemtech.notepad
 - Source project: `../notepad-app`
-- Privacy Policy (EN/AZ): https://biemtech.com/privacy/notik/
+- Privacy Policy: https://biemtech.com/privacy/notik/
 - Local data deletion: https://biemtech.com/privacy/notik/#delete-data
 - Support: info@biemtech.com
 
@@ -125,9 +126,10 @@ An offline 3D endless runner through a winter world with wildlife, arithmetic ga
 
 ### Squad Surge: Army Multiplier
 
-A portrait tabletop strategy game with toy soldiers, multiplier gates, and a 10-level campaign. Currently in development. The source project uses the working name Tabletop Block Guards.
+A portrait tabletop strategy game with toy soldiers, multiplier gates, and a 10-level campaign. Available on Google Play. The source project uses the working name Tabletop Block Guards.
 
 - Package: `com.biemtech.squadsurge`
+- Google Play: https://play.google.com/store/apps/details?id=com.biemtech.squadsurge
 - Privacy Policy: https://biemtech.com/privacy/squad-surge/
 
 ### Live Wallpaper: Dark Horror
@@ -140,16 +142,18 @@ An Android live wallpaper collection with 100 animated horror scenes, favorites,
 
 ### Sudoku
 
-An offline portrait Sudoku game with daily puzzles, 90 journey levels, smart hints, achievements, and three themes. Currently in development.
+An offline portrait Sudoku game with daily puzzles, 90 journey levels, smart hints, achievements, and three themes. Available on Google Play.
 
 - Package: `com.biemtech.sudoku`
+- Google Play: https://play.google.com/store/apps/details?id=com.biemtech.sudoku
 - Privacy Policy: https://biemtech.com/privacy/sudoku/
 
-### Coil
+### Coil: Offline Snake Game
 
-A real-time multiplayer snake arena game with web and Android clients, plus a separate offline Android build. Currently in development; Coil is a working title. The site uses temporary concept artwork.
+An offline snake arena game for Android with 100 bot rivals and Endless, Timed, and Teams modes. Available on Google Play.
 
-- Online Android package: `com.biemtech.coil`
+- Package: `com.biemtech.coil`
+- Google Play: https://play.google.com/store/apps/details?id=com.biemtech.coil
 - Privacy Policy: https://biemtech.com/privacy/coil/
 
 ### Kurikulum Dəftəri

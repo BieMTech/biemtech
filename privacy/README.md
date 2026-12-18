@@ -10,7 +10,7 @@ Static privacy policy pages for BieMTech mobile applications, hosted on GitHub P
 
 | App                | Languages                                      | Link                                                              |
 | ------------------ | ---------------------------------------------- | ----------------------------------------------------------------- |
-| Inkborn | EN, AZ | [View](https://biemtech.com/privacy/inkborn/) |
+| Inkborn | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/inkborn/) |
 | Deep Rover | EN, AZ | [View](https://biemtech.com/privacy/deep-rover/) |
 | Math Games for Kids Ages 5-8 | EN, AZ                                         | [View](https://biemtech.com/privacy/mathkids/)                     |
 | Math Kids          | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/math-kids/)                    |
@@ -26,9 +26,9 @@ Static privacy policy pages for BieMTech mobile applications, hosted on GitHub P
 | Squad Surge: Army Multiplier | EN, AZ | [View](https://biemtech.com/privacy/squad-surge/) |
 | Live Wallpaper: Dark Horror | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/dark-alive/) |
 | LiD Trainer | EN, AZ, DE | [View](https://biemtech.com/privacy/lid-trainer/) |
-| Coil | EN, AZ | [View](https://biemtech.com/privacy/coil/) |
+| Coil | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/coil/) |
 | Kurikulum Dəftəri | EN, AZ | [View](https://biemtech.com/privacy/kurikulum/) |
-| Notik | EN, AZ | [View](https://biemtech.com/privacy/notik/) |
+| Notik | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/notik/) |
 
 ---
 

@@ -2140,18 +2140,18 @@ const FOUNDER_PROFILES = {
 for (const [lang, entries] of Object.entries(FOUNDER_PROFILES)) Object.assign(I18N[lang], entries);
 
 const COIL_CARDS = {
-  en: "Enter a real-time multiplayer arena, collect glowing orbs, grow your worm, and climb the leaderboard.",
-  az: "Real vaxtlı çoxoyunçulu arenaya qoşul, parlaq kürələri topla, ilanını böyüt və liderlər cədvəlində yüksəl.",
-  ru: "Выходите на многопользовательскую арену в реальном времени, собирайте светящиеся сферы, растите змейку и поднимайтесь в таблице лидеров.",
-  tr: "Gerçek zamanlı çok oyunculu arenaya gir, parlayan küreleri topla, yılanını büyüt ve liderlik tablosunda yüksel.",
-  de: "Betritt eine Multiplayer-Arena in Echtzeit, sammle leuchtende Kugeln, lass deine Schlange wachsen und steige in der Bestenliste auf.",
-  fr: "Entrez dans une arène multijoueur en temps réel, ramassez des orbes lumineux, faites grandir votre serpent et grimpez au classement.",
-  es: "Entra en una arena multijugador en tiempo real, recoge orbes brillantes, haz crecer tu serpiente y sube en la clasificación.",
-  pt: "Entre numa arena multijogador em tempo real, apanhe orbes brilhantes, faça a sua cobra crescer e suba na classificação.",
-  it: "Entra in un'arena multigiocatore in tempo reale, raccogli sfere luminose, fai crescere il tuo serpente e scala la classifica.",
-  ar: "ادخل ساحة متعددة اللاعبين في الوقت الفعلي، واجمع الكرات المضيئة، وزد طول ثعبانك، وتقدم في لوحة الصدارة.",
-  zh: "进入实时多人竞技场，收集发光能量球，让你的蛇不断成长，冲击排行榜。",
-  ja: "リアルタイムのマルチプレイヤーアリーナで光るオーブを集め、ヘビを成長させてランキングを上げよう。"
+  en: "Play a snake arena game offline against 100 bot rivals. Collect glowing food, grow your worm, and choose Endless, Timed, or Teams mode.",
+  az: "İnternetsiz ilan arenasında 100 bot rəqibə qarşı oyna. Parlaq qidaları topla, ilanını böyüt və sonsuz, vaxtlı və ya komanda rejimini seç.",
+  ru: "Играйте офлайн на змеиной арене против 100 ботов. Собирайте светящуюся еду, растите змейку и выбирайте бесконечный, временной или командный режим.",
+  tr: "Yılan arenasında 100 bot rakibe karşı çevrimdışı oyna. Parlayan yiyecekleri topla, yılanını büyüt ve sonsuz, süreli veya takım modunu seç.",
+  de: "Spiele offline in einer Schlangen-Arena gegen 100 Bots. Sammle leuchtendes Futter, lass deine Schlange wachsen und wähle den Endlos-, Zeit- oder Teammodus.",
+  fr: "Jouez hors ligne dans une arène de serpents contre 100 bots. Ramassez de la nourriture lumineuse, faites grandir votre serpent et choisissez le mode sans fin, chronométré ou en équipes.",
+  es: "Juega sin conexión en una arena de serpientes contra 100 bots. Recoge comida brillante, haz crecer tu serpiente y elige el modo infinito, contrarreloj o por equipos.",
+  pt: "Jogue offline numa arena de cobras contra 100 bots. Apanhe comida brilhante, faça a sua cobra crescer e escolha o modo infinito, cronometrado ou por equipas.",
+  it: "Gioca offline in un'arena di serpenti contro 100 bot. Raccogli cibo luminoso, fai crescere il tuo serpente e scegli la modalità infinita, a tempo o a squadre.",
+  ar: "العب دون اتصال في ساحة ثعابين ضد 100 خصم آلي. اجمع الطعام المضيء، وزد طول ثعبانك، واختر الوضع اللانهائي أو المؤقّت أو وضع الفرق.",
+  zh: "离线进入贪吃蛇竞技场，与100个机器人对手较量。收集发光食物，让你的蛇不断成长，并选择无尽、计时或团队模式。",
+  ja: "オフラインのヘビアリーナで100体のボットと対戦。光るエサを集めてヘビを成長させ、エンドレス、タイム制、チームの各モードから選ぼう。"
 };
 for (const [lang, description] of Object.entries(COIL_CARDS)) I18N[lang].coil_desc = description;
 

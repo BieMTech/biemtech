@@ -1,10 +1,9 @@
 const NOTIK_COPY = {
   en: {
-    about: "About", apps: "Apps", privacy: "Privacy", status: "● In Development", statusPlain: "In Development",
+    about: "About", apps: "Apps", privacy: "Privacy", status: "● Available on Google Play", statusPlain: "Available on Google Play",
     tagline: "A little space for every idea.",
     description: "Capture a thought, make a checklist, sketch an idea, or record a voice note. Keep everything organized with categories, colors, and reminders in a personal notebook on your device.",
-    updates: "Contact us for updates →", policy: "Privacy Policy",
-    availability: "Notik is in development. Public availability and features may change before release.",
+    updates: "Get it on Google Play ↗", policy: "Privacy Policy",
     previewTitle: "Small notes. Bright ideas.", previewBody: "Your thoughts, plans, and little reminders, together in one place.",
     strip1: "Notes & checklists", strip2: "Drawings & voice notes", strip3: "Local reminders", strip4: "No account required",
     features: "Features", featuresTitle: "Make room for your everyday ideas",
@@ -15,11 +14,10 @@ const NOTIK_COPY = {
     developer: "Developer", platform: "Platform", statusLabel: "Status", package: "Package", contact: "Contact", home: "Home"
   },
   az: {
-    about: "Haqqımızda", apps: "Tətbiqlər", privacy: "Məxfilik", status: "● Hazırlanır", statusPlain: "Hazırlanır",
+    about: "Haqqımızda", apps: "Tətbiqlər", privacy: "Məxfilik", status: "● Google Play-də mövcuddur", statusPlain: "Google Play-də mövcuddur",
     tagline: "Hər fikir üçün kiçik bir yer.",
     description: "Fikrinizi yazın, siyahı yaradın, rəsm çəkin və ya səsli qeyd edin. Kateqoriyalar, rənglər və xatırlatmalarla hər şeyi cihazınızdakı şəxsi dəftərinizdə nizamlayın.",
-    updates: "Yeniliklər üçün əlaqə saxlayın →", policy: "Məxfilik siyasəti",
-    availability: "Notik hazırlanma mərhələsindədir. İctimai buraxılışa qədər əlçatanlıq və funksiyalar dəyişə bilər.",
+    updates: "Google Play-dən yüklə ↗", policy: "Məxfilik siyasəti",
     previewTitle: "Kiçik qeydlər. Parlaq fikirlər.", previewBody: "Fikirləriniz, planlarınız və kiçik xatırlatmalarınız bir yerdə.",
     strip1: "Qeydlər və siyahılar", strip2: "Rəsmlər və səsli qeydlər", strip3: "Yerli xatırlatmalar", strip4: "Hesab tələb olunmur",
     features: "Xüsusiyyətlər", featuresTitle: "Gündəlik fikirlərinizə yer ayırın",

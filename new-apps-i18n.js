@@ -74,8 +74,8 @@ const APP_DETAILS = {
   }
 };
 
-// Release copy is scoped to this app; Squad Surge remains in development.
-const DARK_RELEASE_COPY = {
+// Every app that uses this script is published on Google Play.
+const RELEASE_COPY = {
   en: ["Available on Google Play", "Get it on Google Play ↗"],
   az: ["Google Play-də mövcuddur", "Google Play-dən yüklə ↗"],
   ru: ["Доступно в Google Play", "Скачать в Google Play ↗"],
@@ -98,12 +98,10 @@ function renderDetail(language) {
   const translations = Object.fromEntries(DETAIL_KEYS.map((key, index) => [key, common[index]]));
   const detailKeys = app === "skyHook" ? [...APP_DETAIL_KEYS.slice(0, 6), "concept_note"] : APP_DETAIL_KEYS;
   detailKeys.forEach((key, index) => { translations[key] = details[index]; });
-  if (app === "dark") {
-    const [status, download] = DARK_RELEASE_COPY[lang];
-    translations.status = "● " + status;
-    translations.status_plain = status;
-    translations.contact_btn = download;
-  }
+  const [status, download] = RELEASE_COPY[lang];
+  translations.status = "● " + status;
+  translations.status_plain = status;
+  translations.contact_btn = download;
   document.querySelectorAll("[data-detail]").forEach((element) => {
     const value = translations[element.dataset.detail];
     if (value !== undefined) element.textContent = value;

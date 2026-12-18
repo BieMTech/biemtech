@@ -40,7 +40,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Дети",
     b9: "Notik — блокнот общего назначения. Он не запрашивает возраст пользователя, не создаёт детские профили и не собирает намеренно содержимое детских заметок на серверах BieMTech. Если родитель или опекун обеспокоен передачей нам персональных данных через службу поддержки, он может обратиться к нам, чтобы мы рассмотрели запрос и приняли меры.",
     h10: "10. Изменения и контакты",
-    b10: "Notik находится в разработке, и его функции могут измениться до публичного выпуска. Если порядок обработки данных изменится, мы обновим политику и дату её вступления в силу. По вопросам конфиденциальности, поддержки или удаления данных обращайтесь в BieMTech:",
+    b10: "Если порядок обработки данных изменится, мы обновим политику и дату её вступления в силу. По вопросам конфиденциальности, поддержки или удаления данных обращайтесь в BieMTech:",
     app: "Страница приложения Notik",
     home: "Главная"
   },
@@ -85,7 +85,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Çocuklar",
     b9: "Notik genel amaçlı bir not defteridir. Kullanıcının yaşını sormaz, çocuk profilleri oluşturmaz ve çocukların not içeriklerini BieMTech sunucularında bilerek toplamaz. Bir ebeveyn veya veli destek üzerinden bize gönderilen kişisel bilgiler konusunda endişe duyuyorsa talebi inceleyip ele alabilmemiz için bize ulaşabilir.",
     h10: "10. Değişiklikler ve iletişim",
-    b10: "Notik geliştirme aşamasındadır ve özellikler herkese açık sürümden önce değişebilir. Veri işleme biçimi değiştiğinde bu politikayı ve yürürlük tarihini güncelleyeceğiz. Gizlilik, destek veya verilerin silinmesiyle ilgili talepler için BieMTech ile iletişime geçin:",
+    b10: "Veri işleme biçimi değiştiğinde bu politikayı ve yürürlük tarihini güncelleyeceğiz. Gizlilik, destek veya verilerin silinmesiyle ilgili talepler için BieMTech ile iletişime geçin:",
     app: "Notik uygulama sayfası",
     home: "Ana sayfa"
   },
@@ -130,7 +130,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Kinder",
     b9: "Notik ist ein Notizbuch zur allgemeinen Nutzung. Die App fragt nicht nach dem Alter, erstellt keine Kinderprofile und erfasst nicht absichtlich den Inhalt von Notizen von Kindern auf BieMTech-Servern. Wenn Eltern oder Erziehungsberechtigte Bedenken zu personenbezogenen Daten haben, die an unseren Support gesendet wurden, können sie uns kontaktieren, damit wir den Vorgang prüfen und bearbeiten.",
     h10: "10. Änderungen und Kontakt",
-    b10: "Notik befindet sich in Entwicklung. Funktionen können sich bis zur öffentlichen Freigabe ändern. Bei Änderungen der Datenverarbeitung aktualisieren wir diese Erklärung und ihr Gültigkeitsdatum. Bei Fragen zum Datenschutz, für Support oder für Löschanfragen kontaktieren Sie BieMTech:",
+    b10: "Bei Änderungen der Datenverarbeitung aktualisieren wir diese Erklärung und ihr Gültigkeitsdatum. Bei Fragen zum Datenschutz, für Support oder für Löschanfragen kontaktieren Sie BieMTech:",
     app: "Seite der Notik-App",
     home: "Startseite"
   },
@@ -175,7 +175,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Enfants",
     b9: "Notik est un carnet destiné à un usage général. L’application ne demande pas l’âge des utilisateurs, ne crée pas de profils d’enfants et ne collecte pas intentionnellement le contenu de notes d’enfants sur les serveurs de BieMTech. Un parent ou tuteur qui s’inquiète de données personnelles qui nous auraient été communiquées via l’assistance peut nous contacter pour que nous examinions et traitions sa demande.",
     h10: "10. Modifications et contact",
-    b10: "Notik est en cours de développement et ses fonctionnalités peuvent évoluer avant sa mise à disposition du public. Nous réviserons cette politique et sa date d’entrée en vigueur si le traitement des données change. Pour toute question de confidentialité, demande d’assistance ou de suppression, contactez BieMTech :",
+    b10: "Nous réviserons cette politique et sa date d’entrée en vigueur si le traitement des données change. Pour toute question de confidentialité, demande d’assistance ou de suppression, contactez BieMTech :",
     app: "Page de l’application Notik",
     home: "Accueil"
   },
@@ -220,7 +220,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Menores",
     b9: "Notik es un cuaderno de uso general. No solicita la edad del usuario, no crea perfiles infantiles ni recopila de forma intencionada notas de menores en los servidores de BieMTech. Si un padre, madre o tutor tiene dudas sobre información personal que nos hayan enviado a través de asistencia, puede ponerse en contacto con nosotros para que revisemos y atendamos su solicitud.",
     h10: "10. Cambios y contacto",
-    b10: "Notik está en desarrollo y sus funciones pueden cambiar antes de su lanzamiento público. Revisaremos esta política y su fecha de entrada en vigor cuando cambie el tratamiento de los datos. Para consultas de privacidad o asistencia, o para solicitar la eliminación de datos, contacta con BieMTech:",
+    b10: "Revisaremos esta política y su fecha de entrada en vigor cuando cambie el tratamiento de los datos. Para consultas de privacidad o asistencia, o para solicitar la eliminación de datos, contacta con BieMTech:",
     app: "Página de la aplicación Notik",
     home: "Inicio"
   },
@@ -265,7 +265,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Crianças",
     b9: "A Notik é um bloco de notas de utilização geral. A aplicação não pede a idade do utilizador, não cria perfis de crianças e não recolhe intencionalmente conteúdo de notas de crianças em servidores da BieMTech. Se um progenitor ou responsável estiver preocupado com informações pessoais que nos tenham sido enviadas através do apoio, pode contactar-nos para analisarmos e tratarmos o pedido.",
     h10: "10. Alterações e contactos",
-    b10: "A Notik está em desenvolvimento e as funcionalidades podem mudar antes do lançamento público. Atualizaremos esta política e a data de entrada em vigor quando o tratamento dos dados mudar. Para questões de privacidade, apoio ou pedidos de eliminação, contacte a BieMTech:",
+    b10: "Atualizaremos esta política e a data de entrada em vigor quando o tratamento dos dados mudar. Para questões de privacidade, apoio ou pedidos de eliminação, contacte a BieMTech:",
     app: "Página da aplicação Notik",
     home: "Página inicial"
   },
@@ -310,7 +310,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. Minori",
     b9: "Notik è un taccuino di uso generale. Non chiede l’età degli utenti, non crea profili per minori e non raccoglie intenzionalmente il contenuto delle loro note sui server BieMTech. Se un genitore o tutore ha dubbi sui dati personali che ci sono stati inviati tramite l’assistenza, può contattarci per consentirci di esaminare e gestire la richiesta.",
     h10: "10. Modifiche e contatti",
-    b10: "Notik è in fase di sviluppo e le funzioni possono cambiare prima del rilascio pubblico. Aggiorneremo questa informativa e la data di entrata in vigore se cambia il trattamento dei dati. Per domande sulla privacy, assistenza o richieste di eliminazione, contatta BieMTech:",
+    b10: "Aggiorneremo questa informativa e la data di entrata in vigore se cambia il trattamento dei dati. Per domande sulla privacy, assistenza o richieste di eliminazione, contatta BieMTech:",
     app: "Pagina dell’app Notik",
     home: "Pagina iniziale"
   },
@@ -355,7 +355,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. الأطفال",
     b9: "Notik دفتر ملاحظات للاستخدام العام. لا يطلب سنّ المستخدم ولا ينشئ ملفات شخصية للأطفال ولا يجمع عن قصد محتوى ملاحظات الأطفال على خوادم BieMTech. إذا كان أحد الوالدين أو الأوصياء قلقًا بشأن معلومات شخصية أُرسلت إلينا عبر الدعم، فيمكنه التواصل معنا لمراجعة الطلب ومعالجته.",
     h10: "10. التغييرات وطرق التواصل",
-    b10: "لا يزال Notik قيد التطوير وقد تتغيّر ميزاته قبل الإطلاق العام. سنراجع هذه السياسة وتاريخ سريانها عند تغيّر طريقة معالجة البيانات. للأسئلة المتعلقة بالخصوصية أو الدعم أو طلبات الحذف، تواصل مع BieMTech:",
+    b10: "سنراجع هذه السياسة وتاريخ سريانها عند تغيّر طريقة معالجة البيانات. للأسئلة المتعلقة بالخصوصية أو الدعم أو طلبات الحذف، تواصل مع BieMTech:",
     app: "صفحة تطبيق Notik",
     home: "الصفحة الرئيسية"
   },
@@ -400,7 +400,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. 儿童",
     b9: "Notik 是一款通用笔记应用。它不会询问用户年龄、创建儿童资料或有意在 BieMTech 服务器上收集儿童的笔记内容。如果父母或监护人对通过支持渠道发送给我们的个人信息有疑虑，可以联系我们，以便我们审核并处理该请求。",
     h10: "10. 变更和联系方式",
-    b10: "Notik 正在开发，功能可能在公开发布前发生变化。数据处理方式发生变化时，我们将更新本政策及其生效日期。如有隐私问题、需要支持或希望申请删除数据，请联系 BieMTech：",
+    b10: "数据处理方式发生变化时，我们将更新本政策及其生效日期。如有隐私问题、需要支持或希望申请删除数据，请联系 BieMTech：",
     app: "Notik 应用页面",
     home: "首页"
   },
@@ -445,7 +445,7 @@ const NOTIK_POLICY_TRANSLATIONS = {
     h9: "9. お子様について",
     b9: "Notik は一般向けのノートアプリです。年齢を尋ねたり、子ども用のプロフィールを作成したり、BieMTech のサーバー上で子どものメモの内容を意図的に収集したりすることはありません。サポートを通じて送られた個人情報について保護者の方が懸念をお持ちの場合は、内容を確認して対応できるようお問い合わせください。",
     h10: "10. 変更とお問い合わせ",
-    b10: "Notik は開発中のため、一般公開までに機能が変わる場合があります。データの取り扱いが変わった場合は、本ポリシーと発効日を更新します。プライバシーに関する質問、サポート、削除のご依頼は BieMTech までご連絡ください。",
+    b10: "データの取り扱いが変わった場合は、本ポリシーと発効日を更新します。プライバシーに関する質問、サポート、削除のご依頼は BieMTech までご連絡ください。",
     app: "Notik アプリのページ",
     home: "ホーム"
   }

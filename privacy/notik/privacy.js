@@ -29,7 +29,7 @@
       b8Web: "Dəstəyə e-poçt göndərdiyinizdə müraciətə cavab vermək üçün ünvanınızı, mesajınızı və əlavələrinizi alırıq. Tətbiq olunan saxlanma tələbləri nəzərə alınmaqla yazışmaların silinməsini istəyə bilərsiniz. Bu sayt GitHub Pages-də yerləşir və hostinq IP ünvanı və brauzer məlumatları kimi adi sorğu məlumatlarını alır. Sayt seçilmiş dili brauzerdə saxlayır. Cihaz ehtiyat nüsxəsi, hostinq, e-poçt və paylaşma xidmətlərinin öz məxfilik siyasətləri var.",
       googlePrivacy: "Google Məxfilik Siyasəti",
       github: "GitHub Məxfilik Bəyanatı", h9: "9. Uşaqlar", b9: "Notik ümumi təyinatlı qeyd dəftəridir. İstifadəçinin yaşını istəmir, uşaq profilləri yaratmır və uşaqların qeyd məzmununu BieMTech serverlərində bilərəkdən toplamır. Valideyn və ya qəyyum dəstək vasitəsilə bizə göndərilən şəxsi məlumatla bağlı narahatdırsa, müraciətə baxmağımız üçün bizimlə əlaqə saxlaya bilər.",
-      h10: "10. Dəyişikliklər və əlaqə", b10: "Notik hazırlanma mərhələsindədir və ictimai buraxılışa qədər funksiyalar dəyişə bilər. Məlumatlarla işləmə dəyişdikdə bu siyasəti və qüvvəyə minmə tarixini yeniləyəcəyik. Məxfilik, dəstək və ya silinmə müraciətləri üçün BieMTech ilə əlaqə saxlayın:",
+      h10: "10. Dəyişikliklər və əlaqə", b10: "Məlumatlarla işləmə dəyişdikdə bu siyasəti və qüvvəyə minmə tarixini yeniləyəcəyik. Məxfilik, dəstək və ya silinmə müraciətləri üçün BieMTech ilə əlaqə saxlayın:",
       app: "Notik tətbiq səhifəsi", home: "Ana səhifə"
     }
   };
