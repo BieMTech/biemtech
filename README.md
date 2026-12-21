@@ -78,7 +78,7 @@ A cheerful 3D arcade game for ages 13 and up, with offline play and optional rew
 
 ### REX: Dragon Flight
 
-A one-touch dragon arcade game for ages 6 and up, available on Google Play with optional Play Games leaderboards.
+A one-touch dragon arcade game for ages 13 and up, available on Google Play. Core play works offline. Play Games leaderboards, Google AdMob reward videos and in-app purchases are optional.
 
 - Package: `com.biemtech.rex`
 - Google Play: https://play.google.com/store/apps/details?id=com.biemtech.rex
@@ -155,6 +155,15 @@ An offline snake arena game for Android with 100 bot rivals and Endless, Timed, 
 - Package: `com.biemtech.coil`
 - Google Play: https://play.google.com/store/apps/details?id=com.biemtech.coil
 - Privacy Policy: https://biemtech.com/privacy/coil/
+
+### Pocket Highway
+
+A miniature Android racing game for ages 13 and up, with the Forest Cup, Endless and Daily Challenge modes and 52 collectible cars. It shows Google AdMob ads, including optional reward videos, and has no in-app purchases. Currently in closed testing on Google Play.
+
+- App page: https://biemtech.com/pocket-highway.html
+- Package: `com.biemtech.pockethighway`
+- Source project: `../pocket-highway`
+- Privacy Policy (EN/AZ): https://biemtech.com/privacy/pocket-highway/
 
 ### Kurikulum Dəftəri
 

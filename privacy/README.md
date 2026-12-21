@@ -27,6 +27,7 @@ Static privacy policy pages for BieMTech mobile applications, hosted on GitHub P
 | Live Wallpaper: Dark Horror | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/dark-alive/) |
 | LiD Trainer | EN, AZ, DE | [View](https://biemtech.com/privacy/lid-trainer/) |
 | Coil | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/coil/) |
+| Pocket Highway | EN, AZ | [View](https://biemtech.com/privacy/pocket-highway/) |
 | Kurikulum Dəftəri | EN, AZ | [View](https://biemtech.com/privacy/kurikulum/) |
 | Notik | EN, AZ, RU, TR, DE, FR, ES, PT, IT, AR, ZH, JA | [View](https://biemtech.com/privacy/notik/) |
 
@@ -51,6 +52,7 @@ squad-surge/index.html      # Rewarded AdMob ads, Google Play purchases, policy-
 dark-alive/index.html
 lid-trainer/index.html
 coil/index.html
+pocket-highway/index.html   # AdMob ads and UMP ad privacy choices
 kurikulum/index.html        # Privacy policy and #delete-account request path
 notik/index.html            # Local notebook, permissions, backups, and #delete-data
 ```
