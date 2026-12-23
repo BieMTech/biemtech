@@ -163,7 +163,7 @@ A miniature Android racing game for ages 13 and up, with the Forest Cup, Endless
 - App page: https://biemtech.com/pocket-highway.html
 - Package: `com.biemtech.pockethighway`
 - Source project: `../pocket-highway`
-- Privacy Policy (EN/AZ): https://biemtech.com/privacy/pocket-highway/
+- Privacy Policy (12 site languages): https://biemtech.com/privacy/pocket-highway/
 
 ### Kurikulum Dəftəri
 
