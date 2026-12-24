@@ -62,7 +62,7 @@
     </header>
     <main id="policy-content"></main>
     <footer>© <span id="year">2026</span> BieMTech · <span id="rights">All rights reserved.</span></footer>
-    <script src="policy-i18n.js?v=2026-10-28"></script>
+    <script src="policy-i18n.js?v=2026-12-25"></script>
     <script>
       function render(lang) {
         const t = DARK_ALIVE_POLICY[lang] || DARK_ALIVE_POLICY.en;
@@ -89,7 +89,7 @@
           const h2 = document.createElement("h2");
           h2.textContent = heading;
           const p = document.createElement("p");
-          p.textContent = body;
+          p.innerHTML = body;
           section.append(h2, p);
           main.append(section);
         }
