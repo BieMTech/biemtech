@@ -78,7 +78,7 @@ A cheerful 3D arcade game for ages 13 and up, with offline play and optional rew
 
 ### REX: Dragon Flight
 
-A one-touch dragon arcade game for ages 13 and up, available on Google Play. Core play works offline. Play Games leaderboards, Google AdMob reward videos and in-app purchases are optional.
+A one-touch dragon arcade game for ages 6 and up, available on Google Play. Core play works offline. Play Games leaderboards, Google AdMob reward videos and in-app purchases are optional.
 
 - Package: `com.biemtech.rex`
 - Google Play: https://play.google.com/store/apps/details?id=com.biemtech.rex
