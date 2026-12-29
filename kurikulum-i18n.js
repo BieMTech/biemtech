@@ -17,13 +17,13 @@
       developer: "Developer", platform: "Platforms", platformValue: "Web / PWA, Android and iOS in development",
       language: "App language", account: "Account", accountValue: "Required to save progress", contact: "Contact",
       deletion: "Account deletion", back: "← All privacy policies", appPage: "Kurikulum Dəftəri app page",
-      meta: "Effective date: October 28, 2026 · Developer: BieMTech · App ID: com.biemtech.kurikulum",
-      summary: "Kurikulum Dəftəri uses an account to save your practice answers, test results, and progress on our server. Appearance settings stay on your device. You can delete your account from your profile or request deletion by email.",
+      meta: "Effective date: December 29, 2026 · Developer: BieMTech · App ID: com.biemtech.kurikulum",
+      summary: "The offline Android app keeps your account and study progress on your device. The web version stores its account and progress on BieMTech's server. Android versions with advertising use Google AdMob. When paid subscriptions are available in Android, Google Play processes payments.",
       deletionTitle: "Delete your account and data",
-      deletionSteps: "In the app or web version, open Profil → Hesabı sil, enter your current password, and confirm with Həmişəlik sil. This permanently removes your account and the linked records listed below.",
-      deletionEmail: "You can also request deletion without installing the app. Email info@biemtech.com from your registered address with the subject “Kurikulum Dəftəri — account deletion”. We may verify account ownership before acting. Never email your password.",
+      deletionSteps: "In the Android app or the web version, open Profil → Hesabı sil, enter your current password, and confirm with Həmişəlik sil. This removes the account and its associated study records for that version.",
+      deletionEmail: "To request deletion of a web account or support records we hold, email info@biemtech.com from the address you used for the account or correspondence with the subject “Kurikulum Dəftəri — account deletion”. We may verify ownership. Keep your password private.",
       deletionAction: "Request account deletion by email →",
-      deletionData: "Deletion removes your profile, password hash, sign-in sessions, practice and test history, answers, mistakes, bookmarks and notes, daily activity, question reports, and subscription records from the active application database. Signing out or uninstalling the app does not delete your server account. Local preferences can be cleared through your browser or device settings. See “Retention” below for separate logs and correspondence."
+      deletionData: "You can remove the offline Android account and data without opening the app by clearing Kurikulum Dəftəri's storage in Android settings or uninstalling it. This clears the app's local installation. To delete a web account, use the web profile or email steps above. Contact us for help with deletion. Manage or cancel Google Play subscriptions separately in Google Play."
     },
     az: {
       about: "Haqqımızda", apps: "Tətbiqlər", privacy: "Məxfilik", policy: "Məxfilik siyasəti", home: "Ana səhifə",
@@ -41,13 +41,13 @@
       developer: "Tərtibatçı", platform: "Platformalar", platformValue: "Veb / PWA, Android və iOS hazırlanır",
       language: "Tətbiqin dili", account: "Hesab", accountValue: "İrəliləyişi saxlamaq üçün tələb olunur", contact: "Əlaqə",
       deletion: "Hesabın silinməsi", back: "← Bütün məxfilik siyasətləri", appPage: "Kurikulum Dəftəri tətbiq səhifəsi",
-      meta: "Qüvvəyə minmə tarixi: 28 oktyabr 2026 · Tərtibatçı: BieMTech · Tətbiq ID-si: com.biemtech.kurikulum",
-      summary: "Kurikulum Dəftəri məşq cavablarınızı, sınaq nəticələrinizi və irəliləyişinizi serverimizdə saxlamaq üçün hesabdan istifadə edir. Görünüş ayarları cihazınızda qalır. Hesabınızı profildən silə və ya e-poçtla silinmə istəyə bilərsiniz.",
+      meta: "Qüvvəyə minmə tarixi: 29 dekabr 2026 · Tərtibatçı: BieMTech · Tətbiq ID-si: com.biemtech.kurikulum",
+      summary: "Serversiz Android tətbiqi hesabınızı və hazırlıq irəliləyişinizi cihazınızda saxlayır. Veb versiyanın hesabı və irəliləyişi BieMTech serverində saxlanılır. Reklam dəstəyi olan Android versiyaları Google AdMob-dan istifadə edir. Android-də ödənişli abunəlik əlçatan olduqda ödənişi Google Play emal edir.",
       deletionTitle: "Hesabınızı və məlumatlarınızı silin",
-      deletionSteps: "Tətbiqdə və ya veb versiyada Profil → Hesabı sil bölməsini açın, cari şifrənizi daxil edin və Həmişəlik sil düyməsi ilə təsdiqləyin. Bu, hesabınızı və aşağıda göstərilən əlaqəli qeydləri həmişəlik silir.",
-      deletionEmail: "Tətbiqi quraşdırmadan da silinmə istəyə bilərsiniz. Qeydiyyat ünvanınızdan info@biemtech.com ünvanına “Kurikulum Dəftəri — hesabın silinməsi” mövzusu ilə yazın. Əməliyyatdan əvvəl hesabın sizə məxsusluğunu yoxlaya bilərik. Şifrənizi heç vaxt e-poçtla göndərməyin.",
+      deletionSteps: "Android tətbiqində və ya veb versiyada Profil → Hesabı sil bölməsini açın, cari şifrənizi daxil edin və Həmişəlik sil düyməsi ilə təsdiqləyin. Bu əməliyyat həmin versiyadakı hesabı və onunla əlaqəli hazırlıq qeydlərini silir.",
+      deletionEmail: "Veb hesabınızın və ya bizdə olan dəstək qeydlərinin silinməsi üçün hesabda və ya yazışmada istifadə etdiyiniz e-poçt ünvanından info@biemtech.com ünvanına “Kurikulum Dəftəri — hesabın silinməsi” mövzusu ilə yazın. Hesabın sizə məxsusluğunu yoxlaya bilərik. Şifrənizi məxfi saxlayın.",
       deletionAction: "E-poçtla hesabın silinməsini istəyin →",
-      deletionData: "Silinmə profilinizi, şifrə heşini, giriş sessiyalarını, məşq və sınaq tarixçəsini, cavabları, səhvləri, seçilmiş sualları və qeydləri, gündəlik fəaliyyəti, sual şikayətlərini və abunəlik qeydlərini tətbiqin aktiv bazasından silir. Hesabdan çıxmaq və ya tətbiqi silmək server hesabınızı silmir. Yerli seçimləri brauzer və ya cihaz ayarlarından təmizləyə bilərsiniz. Ayrı jurnallar və yazışmalar üçün aşağıdakı “Saxlanma müddəti” bölməsinə baxın."
+      deletionData: "Serversiz Android hesabını və onun məlumatlarını tətbiqi açmadan da silə bilərsiniz. Bunun üçün Android ayarlarında Kurikulum Dəftərinin yaddaşını təmizləyin və ya tətbiqi silin. Bu əməliyyat cihazdakı quraşdırmanın məlumatlarını təmizləyir. Veb hesabını silmək üçün yuxarıdakı veb profil və ya e-poçt addımlarından istifadə edin. Silinmə ilə bağlı kömək üçün bizə yazın. Google Play abunəliyini ayrıca Google Play-də idarə edə və ya ləğv edə bilərsiniz."
     }
   };
   const select = document.getElementById("lang-select");
