@@ -1,6 +1,5 @@
 Object.assign(I18N.en, {
   spring_steps_gameplay: "Gameplay",
-  spring_steps_concept: "Concept artwork",
   spring_steps_jump: "Time your jumps",
   spring_steps_jump_text: "Cross gaps and land on platforms. Hold the jump longer to reach higher platforms.",
   spring_steps_coins: "Collect coins",
@@ -15,7 +14,6 @@ Object.assign(I18N.en, {
 
 Object.assign(I18N.az, {
   spring_steps_gameplay: "Oynanış",
-  spring_steps_concept: "Konsept illüstrasiyası",
   spring_steps_jump: "Vaxtında tullan",
   spring_steps_jump_text: "Boşluqları aş və platformalara en. Daha hündürə qalxmaq üçün ekranın ortasına bir az uzun bas.",
   spring_steps_coins: "Sikkələri topla",
