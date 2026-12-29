@@ -6,6 +6,7 @@ body.app-detail--dark { --accent: #ff6c82; --glow: #4a142a; --panel: #251a28; --
 body.app-detail--wildwood { --accent: #f4cf81; --glow: #344b32; --panel: #252e27; --border: #596b50; }
 body.app-detail--sky-hook { --accent: #a5d9ff; --glow: #263f71; --panel: #252d45; --border: #4d6083; }
 body.app-detail--offline-games { --accent: #d7c7ff; --glow: #422b71; --panel: #2b2440; --border: #5f4d80; }
+body.app-detail--spring-steps { --accent: #8ae0b5; --glow: #213f53; --panel: #203044; --border: #446279; }
 .app-detail .navbar { background: rgba(19, 16, 23, .9); border-color: var(--border); }
 .app-detail .navbar__nav a, .app-detail .navbar__actions { color: #e3dbe5; }
 .app-detail .navbar__nav a:hover { color: var(--accent); }
@@ -28,6 +29,10 @@ body.app-detail--offline-games { --accent: #d7c7ff; --glow: #422b71; --panel: #2
 .app-detail--dark .detail-art img { aspect-ratio: 2/1; }
 .app-detail--wildwood .detail-art img, .app-detail--sky-hook .detail-art img, .app-detail--squad .detail-art img { height: auto; }
 .detail-art figcaption { margin-top: 9px; color: #bcb0c1; font-size: .78rem; text-align: right; }
+.app-detail--spring-steps .detail-art img { aspect-ratio: 16 / 9; }
+.app-detail--spring-steps .detail-gameplay { max-width: 860px; margin: 34px auto 0; }
+.app-detail--spring-steps .detail-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.spring-steps-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 24px 0; }
 .detail-strip { padding: 19px 20px; border-block: 1px solid var(--border); background: #ffffff09; }
 .detail-strip .detail-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; color: #e9dfea; font-size: .88rem; font-weight: 700; }
 .detail-strip span::before { display: inline-block; width: 7px; height: 7px; margin-right: 9px; content: ""; border-radius: 50%; background: var(--accent); }

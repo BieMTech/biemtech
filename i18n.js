@@ -2270,6 +2270,25 @@ for (const [lang, description] of Object.entries(OFFLINE_GAMES_DESCRIPTIONS)) {
   I18N[lang].offline_games_desc = description;
 }
 
+const SPRING_STEPS_DESCRIPTIONS = {
+  en: "Jump between platforms and collect coins in an offline 2D Android game.",
+  az: "İnternetsiz oynanan bu 2D Android oyununda platformalar arasında tullan və sikkələri topla.",
+  ru: "Прыгайте по платформам и собирайте монеты в офлайн-игре для Android.",
+  tr: "Çevrimdışı 2D Android oyununda platformlar arasında zıpla ve paraları topla.",
+  de: "Springe in diesem 2D-Offline-Spiel für Android zwischen Plattformen und sammle Münzen.",
+  fr: "Sautez de plateforme en plateforme et ramassez des pièces dans ce jeu Android 2D hors ligne.",
+  es: "Salta entre plataformas y recoge monedas en un juego 2D sin conexión para Android.",
+  pt: "Salta entre plataformas e apanha moedas neste jogo 2D offline para Android.",
+  it: "Salta tra le piattaforme e raccogli monete in questo gioco 2D offline per Android.",
+  ar: "اقفز بين المنصات واجمع العملات في لعبة أندرويد ثنائية الأبعاد تعمل دون اتصال.",
+  zh: "在这款离线安卓 2D 游戏中跳跃穿越平台并收集金币。",
+  ja: "足場を飛び移ってコインを集める、Android向けオフライン2Dゲーム。"
+};
+
+for (const [lang, description] of Object.entries(SPRING_STEPS_DESCRIPTIONS)) {
+  I18N[lang].spring_steps_desc = description;
+}
+
 /* ── Core functions ────────────────────────────────────── */
 
 /**

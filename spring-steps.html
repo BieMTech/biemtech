@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spring Steps — BieMTech</title>
+    <meta name="description" content="Spring Steps is an offline 2D Android platformer in development by BieMTech. Jump between platforms and collect coins." />
+    <meta property="og:title" content="Spring Steps — BieMTech" />
+    <meta property="og:description" content="An offline Android platformer in development by BieMTech." />
+    <meta property="og:image" content="https://biemtech.com/img/spring-steps-cover.webp" />
+    <link rel="canonical" href="https://biemtech.com/spring-steps.html" />
+    <link rel="icon" href="img/spring-steps-icon.webp" type="image/webp" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="app-detail.css" />
+  </head>
+  <body class="app-detail app-detail--spring-steps">
+    <nav class="spring-steps-nav detail-wrap" aria-label="Site">
+      <a class="detail-button detail-button--outline" href="index.html#apps">← BieMTech</a>
+      <select class="lang-select" id="lang-select" aria-label="Language / Dil">
+        <option value="en">English</option>
+        <option value="az">Azərbaycan dili</option>
+      </select>
+    </nav>
+    <main>
+      <section class="detail-hero detail-wrap" aria-labelledby="game-title">
+        <div class="detail-copy">
+          <img class="detail-icon" src="img/spring-steps-icon.webp" alt="" width="100" height="100" />
+          <p class="detail-status" data-i18n="chip_dev">In Development</p>
+          <h1 class="detail-title" id="game-title">Spring Steps</h1>
+          <p class="detail-description" data-i18n="spring_steps_desc">Jump between platforms and collect coins in an offline 2D Android game.</p>
+          <div class="detail-actions">
+            <a class="detail-button" href="#gameplay" data-i18n="spring_steps_gameplay">Gameplay</a>
+            <a class="detail-button detail-button--outline" href="privacy/spring-steps/" data-i18n="app_privacy_policy">Privacy Policy</a>
+          </div>
+        </div>
+        <figure class="detail-art">
+          <img src="img/spring-steps-cover.webp" alt="A golden square jumping over green platforms toward an arc of coins" width="1600" height="900" fetchpriority="high" />
+          <figcaption data-i18n="spring_steps_concept">Concept artwork</figcaption>
+        </figure>
+      </section>
+      <section id="gameplay" class="detail-section detail-wrap" aria-labelledby="gameplay-title">
+        <h2 id="gameplay-title" data-i18n="spring_steps_gameplay">Gameplay</h2>
+        <div class="detail-grid">
+          <article class="detail-feature">
+            <h3 data-i18n="spring_steps_jump">Time your jumps</h3>
+            <p data-i18n="spring_steps_jump_text">Cross gaps and land on platforms. Hold the jump longer to reach higher platforms.</p>
+          </article>
+          <article class="detail-feature">
+            <h3 data-i18n="spring_steps_coins">Collect coins</h3>
+            <p data-i18n="spring_steps_coins_text">Pick up coins as you move through the level and watch the counter go up.</p>
+          </article>
+          <article class="detail-feature">
+            <h3 data-i18n="spring_steps_touch">Play with touch controls</h3>
+            <p data-i18n="spring_steps_touch_text">Hold the left or right side of the screen to move. Touch the center to jump.</p>
+          </article>
+        </div>
+        <figure class="detail-art detail-gameplay">
+          <img src="img/spring-steps-gameplay.webp" alt="A yellow square next to a gap, with platforms and floating coins ahead" width="640" height="360" loading="lazy" />
+          <figcaption data-i18n="spring_steps_capture">Gameplay capture from the desktop prototype</figcaption>
+        </figure>
+      </section>
+      <div class="detail-meta">
+        <dl class="detail-wrap">
+          <div><dt data-i18n="spring_steps_platform">Platform</dt><dd>Android 7.0+</dd></div>
+          <div><dt data-i18n="spring_steps_build">Current build</dt><dd>0.0.1</dd></div>
+          <div><dt data-i18n="spring_steps_package">Package name</dt><dd><code>com.biemtech.sprigstep</code></dd></div>
+        </dl>
+      </div>
+    </main>
+    <footer class="detail-footer">
+      BieMTech · <a href="privacy/spring-steps/" data-i18n="app_privacy_policy">Privacy Policy</a> · <a href="mailto:info@biemtech.com">info@biemtech.com</a>
+    </footer>
+    <script src="i18n.js"></script>
+    <script src="spring-steps.js"></script>
+  </body>
+</html>
